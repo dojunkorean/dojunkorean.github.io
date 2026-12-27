@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dojun Kim Korean</title>
+<title>Korean with Dojun</title>
 <meta property="og:title" content="Dojun Kim · 1:1 Korean Conversation">
 <meta property="og:description" content="Relaxed 1:1 Korean conversation on Zoom, with gentle corrections and a mini lesson. Any level, free intro. Free Everyday Korean textbooks Lv.1 to Lv.4.">
 <meta property="og:type" content="website">
@@ -15,353 +15,88 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://dojunkorean.github.io/images/og.jpg">
 <meta name="description" content="Relaxed 1:1 Korean conversation on Zoom with Dojun Kim. Gentle corrections, any level, free intro. Free Everyday Korean textbooks Lv.1 to Lv.4.">
-<!-- 사진 칸: class="ph" 요소 안의 글자를 지우고 <img src="파일" alt="설명"> 를 넣으면 칸 모양에 맞게 채워집니다 -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Zilla+Slab:wght@400;600&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
-<style>
-/* VOICE friendly personal tutor site, calm and simple, close to the reference's structure
-   IDEA two-tone pages: cobalt blue bands at top and bottom, warm white and pale blue in between
-   PICTURE the teacher's photo in a soft rounded shape, offerings in ovals
-   COLOUR cobalt blue, warm white, pale blue tint, coral for small marks
-   TYPE Fraunces for headings, Zilla Slab for text, Gowun Batang for Korean
-   LAYOUT centred title, photo left and text right; two offerings side by side; everything stacks on a phone */
-:root{color-scheme:light;--ink:#22262e;--soft:#5b606b;--paper:#fbf7f0;--tint:#e7edf8;--blue:#2448a6;--blue2:#1b3a8c;--coral:#e8574a;--rule:rgba(34,38,46,.18)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Zilla Slab","Gowun Batang",Georgia,serif;overflow-x:clip}
-h1,h2,h3,h4{margin:0;font-family:"Fraunces","Gowun Batang",Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
-h1{font-size:clamp(34px,4.6vw,52px)}
-h2{font-size:clamp(28px,3.4vw,40px)}
-h3{font-size:clamp(22px,2.2vw,28px)}
-h4{font-size:21px;font-weight:600}
-p{margin:0}
-p,li,dd,figcaption,summary{text-wrap:pretty}
-.nw{white-space:nowrap}
-a{color:inherit}
-img{max-width:100%;display:block}
-[hidden]{display:none!important}
-.band{padding:clamp(56px,8vw,96px) max(5vw,16px)}
-.in{max-width:1080px;margin:0 auto}
-.blue{background:var(--blue);color:#fff}
-.paper{background:var(--paper)}
-.tint{background:var(--tint)}
-.blue .small{color:rgba(255,255,255,.8)}
-.center{text-align:center}
-.small{font-size:15px;color:var(--soft)}
-.lead{margin-top:14px;max-width:38em}
-.center .lead{margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:15px;background:var(--blue);color:#fff;font:500 16px/1.25 "Zilla Slab",serif;text-decoration:none;text-align:center;text-wrap:balance}
-.btn:hover{background:var(--blue2)}
-.blue .btn{background:#fff;color:var(--blue)}
-.blue .btn:hover{background:#e7edf8}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.ph{display:grid;place-items:center;background:rgba(36,72,166,.08);border:0;color:var(--soft);font:14px/1.4 "Gowun Batang",serif;text-align:center;padding:10px;overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover}
-.ph:has(img){padding:0;background:none}
-.ph.cover:has(img){box-shadow:8px 10px 0 rgba(20,30,70,.14)}
-.ph>a{display:block;width:100%;height:100%}
-.ph>a img{transition:transform .25s}
-.ph>a:hover img{transform:scale(1.04)}
-@media (prefers-reduced-motion:reduce){.ph>a img{transition:none}}
-.blue .ph{background:rgba(255,255,255,.14);color:rgba(255,255,255,.85)}
 
-/* header */
-.top{padding:22px max(5vw,16px);background:var(--blue);color:#fff}
-.top .in{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px}
-.logo{font:500 24px/1.2 "Fraunces",serif;letter-spacing:-.01em;text-decoration:none}
-.nav{display:flex;gap:24px;font-size:17px}
-.nav a{padding:8px 0;text-decoration:none}
-.nav a:hover,.nav a.cur{text-decoration:underline;text-underline-offset:6px}
 
-/* hand-drawn ring around page titles */
-.ring{position:relative;width:fit-content;margin:0 auto;padding:12px 36px;text-align:center}
-.ring svg{position:absolute;left:-8px;top:-4px;width:calc(100% + 16px);height:calc(100% + 8px);overflow:visible;pointer-events:none}
-.ring path{fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;vector-effect:non-scaling-stroke}
-
-/* photo + text */
-.duo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:40px clamp(32px,6vw,80px);align-items:center;margin-top:clamp(36px,5vw,56px)}
-.blob{width:100%;max-width:360px;aspect-ratio:1;justify-self:center;border-radius:42% 46% 40% 44%/44% 40% 46% 42%}
-.oval{width:100%;max-width:420px;aspect-ratio:16/10;justify-self:center;border-radius:50%}
-.duo h4+h4{margin-top:14px}
-.duo p{margin-top:16px;max-width:34em}
-
-/* two offerings */
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,80px);margin-top:44px}
-.offer{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
-.offer p{max-width:24em}
-.offer .btn{margin-top:auto}
-
-/* start here */
-.start{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:36px clamp(32px,6vw,80px);align-items:center}
-.cover{width:100%;max-width:250px;aspect-ratio:3/4;justify-self:center;border-radius:6px 14px 14px 6px}
-.start p{margin-top:14px;max-width:32em}
-.start b{display:block;margin-top:16px}
-
-/* lessons */
-.split{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px clamp(32px,6vw,80px);align-items:center}
-.checks{display:grid;gap:18px;margin:28px 0 0;padding:0;list-style:none}
-.checks b{display:block}
-.checks b::before{content:"✓ ";color:var(--coral)}
-.shot{width:100%;aspect-ratio:4/3;border-radius:16px}
-.tr{margin:0}
-.tr figcaption{margin-top:12px;text-align:center}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
-.three>div{padding:26px;border-radius:18px;background:#fff}
-.three p{margin-top:8px}
-.note{margin-top:28px}
-.details{max-width:860px;margin:36px auto 0;border-top:1.5px solid var(--rule)}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:4px 32px;padding:18px 0;border-bottom:1.5px solid var(--rule)}
-.row dt{font-weight:600}
-.row dd{margin:0}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,48px);margin:40px 0 0;padding:0;list-style:none}
-.num{display:grid;place-items:center;width:52px;height:52px;margin-bottom:14px;border-radius:50%;background:var(--blue);color:#fff;font:500 22px/1 "Fraunces",serif}
-.steps p{margin-top:8px}
-.go{display:inline-block;margin-top:12px;font-weight:600;text-underline-offset:4px}
-.faq{max-width:760px;margin:36px auto 0}
-details{border-bottom:1.5px solid var(--rule)}
-details:first-of-type{border-top:1.5px solid var(--rule)}
-summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:14px 0;font-weight:600;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;color:var(--coral);font:400 26px/1 "Fraunces",serif;transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 20px;color:var(--soft)}
-
-/* textbooks */
-.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px;margin-top:44px}
-.bk{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
-.bk .cover{max-width:none;margin-bottom:10px}
-.bk .btn{min-height:46px;margin-top:auto;padding:10px 20px;font-size:15px}
-.bk h4{margin-bottom:8px}
-.all{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:48px}
-
-/* payment */
-.pp{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px}
-.pp span{padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.14);font-size:16px;white-space:nowrap}
-.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-top:32px}
-.pk{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border-radius:16px;background:#fff;border:1.5px solid var(--rule);font:inherit;color:inherit;text-align:left;cursor:pointer;min-height:44px}
-.pk b{font-weight:600;line-height:1.3}
-.pk span{color:var(--blue);font-weight:600}
-.pk:hover{border-color:var(--blue)}
-.pk:focus-visible,.cp:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-.methods{display:grid;gap:22px;max-width:860px}
-.m{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px);scroll-margin-top:24px}
-.mh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:8px}
-.tag{font-size:14px;font-weight:600;line-height:1.35;color:var(--blue);background:var(--tint);padding:4px 12px;border-radius:14px}
-.tag.warn{color:#fff;background:var(--coral)}
-.ms{margin:16px 0 0;padding-left:22px;display:grid;gap:8px}
-.ms a{color:var(--blue);text-underline-offset:3px}
-.kv{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 14px;padding:12px 14px;border-radius:12px;background:var(--paper);border:1.5px solid var(--rule);margin-top:10px}
-.kv span{font-size:14px;color:var(--soft);white-space:nowrap}
-.kv code{font:600 16px/1.4 ui-monospace,Consolas,Menlo,monospace;overflow-wrap:anywhere}
-.cp{font:600 15px/1 "Zilla Slab",serif;color:#fff;background:var(--blue);border:0;padding:11px 16px;border-radius:10px;cursor:pointer;min-width:76px}
-.cp.ok{background:#1e8a52}
-.addr{display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:18px;align-items:center}
-.qr{width:132px;height:132px;background:#fff;border-radius:10px;border:1.5px solid var(--rule);padding:4px}
-.chk{margin-top:8px}
-.alert{margin-top:16px;padding:12px 16px;border-radius:12px;background:#fdecea;color:#7a1f17;font-size:15px;line-height:1.5}
-.good{list-style:none;padding:0;margin:40px auto 0;max-width:760px;display:grid;gap:10px}
-.good li{padding:14px 18px;border-radius:14px;background:var(--tint)}
-.details a,details a{color:var(--blue);text-underline-offset:3px}
-@media (max-width:600px){
-.addr{grid-template-columns:minmax(0,1fr)}.qr{display:none}
-.kv{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px}
-.kv span{grid-column:1;grid-row:1}
-.kv .cp{grid-column:2;grid-row:1;padding:9px 14px}
-.kv code{grid-column:1/-1;grid-row:2;font-size:15px}
-.pp{flex-direction:column;align-items:stretch;width:100%;max-width:320px;margin-inline:auto}
-.pp span{display:flex;justify-content:space-between;gap:12px;text-align:left}
-}
-
-a.tg{margin-top:18px}
-.hint{margin-top:12px}
-.blue .hint a{color:#fff;text-underline-offset:3px}
-.note a{color:var(--blue);text-underline-offset:3px}
-
-/* footer */
-.foot{padding:52px max(5vw,16px) 40px}
-.foot .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:start}
-.bye{margin-top:12px}
-.bye span{font-family:"Gowun Batang",serif;font-weight:700}
-.contact{display:grid;grid-template-columns:auto auto;gap:6px 20px;margin:0;font-size:16px}
-.contact dt{color:rgba(255,255,255,.75)}
-.contact dd{margin:0;font-weight:600}
-.contact a{text-underline-offset:4px}
-.copy{grid-column:1/-1;font-size:14px;color:rgba(255,255,255,.7)}
-
-@media (max-width:900px){
-.books{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (max-width:760px){
-.duo,.two,.start,.split,.three,.steps,.foot .in{grid-template-columns:minmax(0,1fr)}
-.row{grid-template-columns:minmax(0,1fr)}
-.blob{max-width:280px}
-.ring{padding:10px 22px}
-h1{font-size:30px}
-.btns .btn{flex:1 1 220px}
-}
-@media (max-width:420px){
-body{font-size:17px}
-h1{font-size:28px}
-.ring{padding:8px 16px}
-.ring svg{left:-4px;width:calc(100% + 8px)}
-.nav{gap:20px}
-}
-@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
-</style>
+<meta name="theme-color" content="#0c2943">
+<link rel="stylesheet" href="style.css">
+<script type="application/json" id="teaching-hours">[{"hours":[1080,1320],"booked":[[1080,1130]]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[600,1080],"booked":[[900,950]]},{"hours":[600,1080],"booked":[[660,710]]}]</script>
+<script src="schedule.js" defer></script>
+<script src="site.js" defer></script>
 </head>
 <body>
-
-<header class="top">
-  <div class="in">
-    <a class="logo" href="#">Dojun Kim</a>
-    <nav class="nav" aria-label="Pages">
-      <a href="#conversation" data-to="conversation">Conversation</a>
-      <a href="#textbooks" data-to="textbooks">Textbooks</a>
-      <a href="#payment" data-to="payment">Payment</a>
-    </nav>
-  </div>
-</header>
-
+<header class="mast"><div class="wrap">
+<a class="brand" href="#" aria-label="Dojun Kim home"><svg viewBox="0 0 44 32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M0 1h8a15 15 0 0 1 0 30H0V1Zm7 7v16h1a8 8 0 0 0 0-16Z"/><path d="M24 1h6v10L37 1h7L34 15.5 44 31h-8l-6-10v10h-6Z"/></svg>Dojun Kim</a>
+<nav aria-label="Main"><a href="#conversation">Lessons &amp; pricing</a><a href="#schedule">Schedule</a><a href="#textbooks">Free textbooks</a><a href="#payment">How to pay</a></nav>
+<div class="actions"><a href="https://www.youtube.com/@Dojun_Kim">YouTube <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5H7m12 0v12"/></svg></a><button id="share" aria-label="Share this page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10H4v10h16V10h-1M12 14V3m-4 4 4-4 4 4"/></svg></button></div>
+<output role="status"></output>
+</div></header>
 <main>
-
-<!-- ============ HOME ============ -->
-<div data-view="home">
-  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
-    <div class="in">
-      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
-        <h1>Let's just talk<br>in Korean.</h1>
-      </div>
-      <div class="duo">
-        <div class="ph blob"><img src="images/hero-beach.jpg" alt="Dojun smiling by the sea" width="720" height="720"></div>
-        <div>
-          <h4>Hi, I'm Dojun!</h4>
-          <h4>I'm Korean, born and raised, and I make short videos about everyday Korean.</h4>
-          <p>No drills and no long grammar talk. We just chat, and when something sounds a little off, I show you how a Korean would say it. Then we keep talking.</p>
-          <div class="btns">
-            <a class="btn" href="#conversation">Try a Conversation</a>
-            <a class="btn" href="#textbooks">Get Free Textbooks</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in">
-      <h2>Two ways to learn</h2>
-      <div class="two">
-        <div class="offer">
-          <div class="ph oval"><img src="images/class-call.jpg?v=4" alt="Dojun on a video call with a live Korean to English translator open" width="1008" height="630" loading="lazy"></div>
-          <h3>1:1 Korean Conversation</h3>
-          <p>A relaxed 50-minute chat on Zoom with a live translator open, so don't worry if your Korean isn't there yet. I'll gently fix things as we go.</p>
-          <a class="btn" href="#conversation">See how it works</a>
-        </div>
-        <div class="offer">
-          <div class="ph oval"><a href="#textbooks" aria-label="See all four free textbooks"><img src="images/books-row.jpg?v=2" alt="The four Everyday Korean textbooks, Lv.1 to Lv.4" width="1008" height="630" loading="lazy"></a></div>
-          <h3>Free Textbooks</h3>
-          <p>Four free PDF books, Lv.1 to Lv.4, each with matching <span class="nw">10-minute</span> YouTube lessons.</p>
-          <a class="btn" href="#textbooks">Browse the free books</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band tint">
-    <div class="in start">
-      <div class="ph cover"><a href="books/everyday-korean-lv1.pdf" download="Everyday-Korean-Lv1-Hangul-and-First-Sentences.pdf" aria-label="Download Everyday Korean Lv.1 free PDF"><img src="images/lv1-free.jpg?v=2" alt="Everyday Korean Lv.1 cover with a Free sticker" width="600" height="800" loading="lazy"></a></div>
-      <div>
-        <h2>New to Korean? Start here.</h2>
-        <b>Hangul and your first sentences, free.</b>
-        <p>Download Lv.1 of Everyday Korean, then watch the YouTube lesson for each day and review it in the book.</p>
-        <div class="btns"><a class="btn" href="books/everyday-korean-lv1.pdf" download="Everyday-Korean-Lv1-Hangul-and-First-Sentences.pdf">Get Lv.1 Free</a></div>
-      </div>
-    </div>
-  </section>
+<section data-view="home">
+<div class="hero"><div class="wrap">
+<div class="intro"><div class="kicker">1:1 lessons on Zoom</div>
+<h1>Korean<br><span>with Dojun</span></h1>
+<p>Practice real conversations at your own pace.</p></div>
+<div class="photo"><img src="images/hero-beach.jpg" alt="Dojun Kim by the sea" width="720" height="720"></div>
+</div></div>
+<div class="wrap hub">
+<div class="welcome"><h2>New to my lessons?</h2>
+<p>Meet me on Zoom to check your level and talk about what you’d like to practice.</p>
+<button class="btn" data-request="0">Request a free intro <span>20 min <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>
 </div>
-
-<!-- ============ CONVERSATION ============ -->
-<div data-view="conversation" hidden>
-  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
-    <div class="in">
-      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
-        <h1>1:1 Korean Conversation</h1>
-      </div>
-      <div class="duo">
-        <div class="ph oval"><img src="images/beach-wide.jpg" alt="Dojun sitting on a rock by the sea" width="840" height="525"></div>
-        <div>
-          <h4>Not a class. Just a good conversation.</h4>
-          <p>We talk about your week, a show you're watching or anything you're curious about. When a sentence comes out a little off, I show you how a Korean would say it, you try it once, and we keep chatting.</p>
-          <p>You pick up a little lesson along the way, without it feeling like one.</p>
-          <div class="btns"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a Free Intro</a></div>
-          <p class="small hint">20&nbsp;minutes to meet and check your level, for free. <a class="nw" href="#payment">How to pay for lessons</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in split">
-      <div>
-        <h2>How our conversation goes</h2>
-        <ul class="checks">
-          <li><b>Zero Korean? No problem</b>We keep a live translation site open while we talk, so even if you can't speak any Korean yet, you'll always know what's being said.</li>
-          <li><b>Chat (30&nbsp;min)</b>Your week, a show, food, travel, anything. You talk, I listen and ask.</li>
-          <li><b>Gentle fixes (15&nbsp;min)</b>I pick a few sentences from our chat and show you how a Korean would say them. You try again.</li>
-          <li><b>Mini lesson (5&nbsp;min)</b>3 useful expressions from today's talk, and I email you the notes.</li>
-          <li><b>Slow, simple Korean</b>Answer however you can, even in broken Korean. Any word you miss shows up in the chat in English.</li>
-          <li><b>No pressure</b>I don't stop you every sentence. Mistakes are welcome, and the conversation keeps flowing.</li>
-        </ul>
-      </div>
-      <figure class="tr">
-        <div class="ph shot"><img src="images/translator.jpg" alt="A live translator turning 안녕하세요 만나서 반갑습니다 into Hello, nice meeting you" width="900" height="675" loading="lazy"></div>
-        <figcaption class="small">A live translator stays open the whole time we talk.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="band tint">
-    <div class="in">
-      <h2 class="center">Any level is welcome</h2>
-      <div class="three">
-        <div><h4>Just starting</h4><p>Simple words and short phrases, with a live translator open the whole time.</p></div>
-        <div><h4>Beginner</h4><p>Everyday topics, with one new pattern picked up from our chat.</p></div>
-        <div><h4>Intermediate</h4><p>Your topics, with the natural endings Koreans really use.</p></div>
-      </div>
-      <p class="note center">Not sure about your level? We'll find out together in your intro chat.</p>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in">
-      <h2 class="center">Details</h2>
-      <dl class="details">
-        <div class="row"><dt>Level</dt><dd>Any level, from complete beginner to intermediate</dd></div>
-        <div class="row"><dt>Format</dt><dd>1:1 conversation on Zoom</dd></div>
-        <div class="row"><dt>Price</dt><dd>Intro &amp; Orientation Free (20&nbsp;min)<br>1 conversation $25 (50&nbsp;min)<br>4 conversations $90, $22.50&nbsp;each, use within 6&nbsp;weeks</dd></div>
-        <div class="row"><dt>Payment</dt><dd>Wise, PayPal, Binance Pay, or crypto: USDT (TRON) and USDC (Solana). <a class="nw" href="#payment">See how to pay</a></dd></div>
-        <div class="row"><dt>Hours (KST)</dt><dd>Weekdays 8–10&nbsp;pm, weekends 10&nbsp;am–9&nbsp;pm</dd></div>
-        <div class="row"><dt>After each chat</dt><dd>3 expressions from our conversation and notes by email</dd></div>
-      </dl>
-      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim/first-lesson">Book a Free Intro</a></div>
-    </div>
-  </section>
-
-  <section class="band tint">
-    <div class="in">
-      <h2 class="center">How to book</h2>
-      <ol class="steps">
-        <li><span class="num">1</span><h4>Pick a time</h4><p>My calendar shows your time zone. First, choose Intro &amp; Orientation: a relaxed chat to check your level and pick topics.</p><a class="go" href="https://cal.com/dojunkim">Open my calendar</a></li>
-        <li><span class="num">2</span><h4>Pay to confirm</h4><p>The intro is free. For conversations after that, pay with Wise, PayPal, Binance Pay, USDT or USDC, then send me a screenshot. Your spot is confirmed once I see it.</p><a class="go" href="#payment">See how to pay</a></li>
-        <li><span class="num">3</span><h4>Join on Zoom</h4><p>Your Zoom link arrives by email right after booking.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in">
-      <h2 class="center">FAQ</h2>
-      <div class="faq">
+<nav aria-label="Explore" class="directory"><a href="#conversation">Lessons &amp; pricing<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#schedule">Schedule<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#textbooks">Free textbooks<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#payment">How to pay<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+</div>
+</section>
+<section data-view="schedule" class="inner" hidden>
+<div class="schedule-head"><a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a>
+<button id="save-week">Save image <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div>
+<div class="split calendar-layout">
+<div class="schedule">
+<div class="local-head">
+  <h1>Weekly schedule</h1>
+  <div class="zone-tabs" role="group" aria-label="Time zone">
+    <button id="device-zone" aria-pressed="true">Your time</button>
+    <button id="seoul-zone" aria-pressed="false">Korea (KST)</button>
+  </div>
+  <select id="tz" aria-label="Choose a time zone"></select>
+</div>
+<div class="date-pager">
+  <button id="prev-week" aria-label="Previous week"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+  <strong id="week-label" aria-live="polite"></strong>
+  <button id="next-week" aria-label="Next week"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div>
+<div class="legend"><span>Available</span><span>Booked</span></div>
+<div id="week-list" aria-label="Lesson hours"></div>
+<details class="kst-image"><summary>Original schedule (KST)</summary>
+<img src="images/weekly-hours.png" width="1600" height="2496" alt="Weekly hours in Seoul (KST, UTC+9). Mon–Fri 6:00 PM – 10:00 PM. Sat–Sun 10:00 AM – 6:00 PM. Already booked: Monday 6:00 PM – 6:50 PM, Saturday 3:00 PM – 3:50 PM, Sunday 11:00 AM – 11:50 AM.">
+<a class="textlink" download="Dojun-Seoul-hours.png" href="images/weekly-hours.png">Save KST image <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></details>
+</div>
+<div class="next-lesson">
+<h2>Choose a lesson</h2>
+<p>Choose a blue time range that fits a 20-minute intro or a 50-minute lesson. I’ll confirm your time before you pay.</p>
+<a class="btn" href="#conversation">Lessons &amp; pricing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+<button class="textlink" data-request="0">Request a free intro <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div></div>
+</section>
+<section data-view="conversation" class="inner" hidden>
+<a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a><h1>Lessons &amp; pricing</h1><p class="lead">One-on-one on Zoom · All levels · USD</p>
+<div class="split"><div>
+<div class="rates">
+<button data-request="0"><span>Intro session<small>20 min · Meet and check your level</small></span><b>Free</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button data-request="1"><span>Single lesson<small>50 minutes</small></span><b>$30</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button data-request="2"><span>4 lessons<small>50 min each · Use within 6 weeks</small><small>$27.50 per lesson</small></span><b>$110</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+</div>
+<p class="hint">Choose a lesson to request a time.</p>
+</div><div><nav class="directory" aria-label="Lesson details"><a href="#schedule">Schedule <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#payment">How to pay <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav></div></div>
+<div class="reading"><h2>Inside a 50-minute lesson</h2>
+  <div class="panel steps">
+    <p><b>30 min</b>Tell me about your week or pick a topic you love. A live translator is always open.</p>
+    <p><b>15 min</b>We try more natural ways to say a few sentences from our chat.</p>
+    <p><b>5 min</b>We review three expressions. I’ll email you the notes.</p>
+  </div>
+  <h2>Common questions</h2>
+  <div class="panel">
+    <details><summary>How do I book?</summary><p>Choose a lesson and send me your preferred date and time. Your request includes both your selected time zone and Seoul time. Please wait for me to confirm your time before paying.</p></details>
+    
         <details><summary>I'm a total beginner. Is that okay?</summary><p>Yes! We keep it simple, and a live translator stays open the whole time, so you'll always understand what we're saying.</p></details>
         <details><summary>Will you correct my mistakes?</summary><p>Yes, gently. I don't stop you every sentence. I note a few things while we talk and go over them together, so the conversation keeps flowing.</p></details>
         <details><summary>What if I don't understand?</summary><p>I'll slow down, use easier words and type the meaning in the chat. You can always ask in English.</p></details>
@@ -369,115 +104,57 @@ h1{font-size:28px}
         <details><summary>What do I need?</summary><p>Zoom, a stable connection and a microphone. Camera on is nice, but it's up to you.</p></details>
         <details><summary>How do I pay?</summary><p>Wise, PayPal, Binance Pay, USDT or USDC. The <a href="#payment">payment page</a> walks you through each one step by step.</p></details>
         <details><summary>Can I reschedule?</summary><p>Yes, for free up to 24&nbsp;hours before your session. After that, the session counts as used. If I cancel, you get it back.</p></details>
-      </div>
-    </div>
-  </section>
-</div>
+      
+  </div>
 
-<!-- ============ TEXTBOOKS ============ -->
-<div data-view="textbooks" hidden>
-  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
-    <div class="in center">
-      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
-        <h1>Everyday Korean</h1>
-      </div>
-      <p class="lead">Four free PDF textbooks for self-study, written in English. Each YouTube lesson follows a day in the book, so you can watch and then review.</p>
-    </div>
-  </section>
+<button class="btn" data-request="0">Request a free intro <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+</section>
+<section data-view="textbooks" class="inner" hidden>
+<a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a><h1>Free textbooks</h1><p class="lead">Everyday Korean · Choose a level to download the PDF.</p>
+<div class="panel library"><a class="book" href="books/everyday-korean-lv1.pdf" download="Everyday-Korean-Lv1-Hangul-and-First-Sentences.pdf"><img src="images/cover-lv1.jpg?v=2" alt="" width="54" height="72" loading="lazy"><span><small>Level 1 · PDF</small>Hangul &amp; First Sentences</span><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="book" href="books/everyday-korean-lv2.pdf" download="Everyday-Korean-Lv2-Everyday-Expansion.pdf"><img src="images/cover-lv2.jpg?v=2" alt="" width="54" height="72" loading="lazy"><span><small>Level 2 · PDF</small>Everyday Expansion</span><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="book" href="books/everyday-korean-lv3.pdf" download="Everyday-Korean-Lv3-Natural-Conversation.pdf"><img src="images/cover-lv3.jpg?v=2" alt="" width="54" height="72" loading="lazy"><span><small>Level 3 · PDF</small>Natural Conversation</span><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+<a class="book" href="books/everyday-korean-lv4.pdf" download="Everyday-Korean-Lv4-Sounding-Native.pdf"><img src="images/cover-lv4.jpg?v=2" alt="" width="54" height="72" loading="lazy"><span><small>Level 4 · PDF</small>Sounding Native</span><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a></div>
+  <a class="btn" href="books/everyday-korean-lv1-4.zip" download="Everyday-Korean-Lv1-4.zip"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Download all four (ZIP)</a>
+  <a class="textlink" href="https://www.youtube.com/@Dojun_Kim"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><rect x="1" y="4.5" width="22" height="15" rx="5" fill="currentColor" stroke="none"/><path fill="#f3f6fb" stroke="none" d="M10 8v8l6-4Z"/></svg> Watch the 10-minute lessons <svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85" fill="none"><path d="M6 18 18 6H7m11 0v11"/></svg></a>
 
-  <section class="band paper">
-    <div class="in">
-      <div class="books">
-        <div class="bk"><div class="ph cover"><a href="books/everyday-korean-lv1.pdf" download="Everyday-Korean-Lv1-Hangul-and-First-Sentences.pdf" aria-label="Download Everyday Korean Lv.1 free PDF"><img src="images/cover-lv1.jpg?v=2" alt="Everyday Korean Lv.1 cover: Hangul &amp; First Sentences" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.1</span><h4>Hangul &amp; First Sentences</h4><a class="btn" href="books/everyday-korean-lv1.pdf" download="Everyday-Korean-Lv1-Hangul-and-First-Sentences.pdf">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><a href="books/everyday-korean-lv2.pdf" download="Everyday-Korean-Lv2-Everyday-Expansion.pdf" aria-label="Download Everyday Korean Lv.2 free PDF"><img src="images/cover-lv2.jpg?v=2" alt="Everyday Korean Lv.2 cover: Everyday Expansion" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.2</span><h4>Everyday Expansion</h4><a class="btn" href="books/everyday-korean-lv2.pdf" download="Everyday-Korean-Lv2-Everyday-Expansion.pdf">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><a href="books/everyday-korean-lv3.pdf" download="Everyday-Korean-Lv3-Natural-Conversation.pdf" aria-label="Download Everyday Korean Lv.3 free PDF"><img src="images/cover-lv3.jpg?v=2" alt="Everyday Korean Lv.3 cover: Natural Conversation" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.3</span><h4>Natural Conversation</h4><a class="btn" href="books/everyday-korean-lv3.pdf" download="Everyday-Korean-Lv3-Natural-Conversation.pdf">Free PDF</a></div>
-        <div class="bk"><div class="ph cover"><a href="books/everyday-korean-lv4.pdf" download="Everyday-Korean-Lv4-Sounding-Native.pdf" aria-label="Download Everyday Korean Lv.4 free PDF"><img src="images/cover-lv4.jpg?v=2" alt="Everyday Korean Lv.4 cover: Sounding Native" width="600" height="800" loading="lazy"></a></div><span class="small">Lv.4</span><h4>Sounding Native</h4><a class="btn" href="books/everyday-korean-lv4.pdf" download="Everyday-Korean-Lv4-Sounding-Native.pdf">Free PDF</a></div>
-      </div>
-      <div class="all">
-        <a class="btn" href="books/everyday-korean-lv1-4.zip" download="Everyday-Korean-Lv1-4.zip">Download All Four</a>
-        <p class="small">Free PDFs, no sign-up. Tap a book to download it.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band tint">
-    <div class="in center">
-      <h3>YouTube lessons</h3>
-      <p class="lead">Full lessons, about 10&nbsp;minutes each. Lv.1&nbsp;Hangul, Lv.2&nbsp;Patterns, Lv.3&nbsp;Natural, Lv.4&nbsp;Fluent. The book links are in every video's description.</p>
-      <div class="btns" style="justify-content:center"><a class="btn" href="https://www.youtube.com/@Dojun_Kim">Watch on YouTube</a></div>
-    </div>
-  </section>
-</div>
-
-<!-- ============ PAYMENT ============ -->
-<div data-view="payment" hidden>
-  <section class="band blue" style="padding-top:clamp(24px,4vw,48px)">
-    <div class="in center">
-      <div class="ring"><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M52 3 C82 2 99 10 99 20 C99 31 78 38 49 38 C21 38 1 31 1 20 C1 10 20 4 57 5"/></svg>
-        <h1>How to pay</h1>
-      </div>
-      <p class="lead">Book your time first, then pay with whichever option is easiest for you. All prices are in US dollars.</p>
-      <div class="pp"><span>Intro &amp; Orientation <b>Free</b></span><span>1 conversation <b>$25</b></span><span>4 conversations <b>$90</b></span></div>
-      <div class="btns" style="justify-content:center"><a class="btn" href="https://cal.com/dojunkim">Book a time</a></div>
-      <p class="small hint">Already booked? Pick how you'd like to pay below.</p>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in">
-      <h2 class="center">Which one should I use?</h2>
-      <div class="pick">
-        <button class="pk" type="button" data-jump="pay-wise"><b>I have a bank card</b><span>Wise</span></button>
-        <button class="pk" type="button" data-jump="pay-paypal"><b>I use PayPal</b><span>PayPal</span></button>
-        <button class="pk" type="button" data-jump="pay-binance"><b>I use Binance</b><span>Binance Pay</span></button>
-        <button class="pk" type="button" data-jump="pay-usdc"><b>I use Coinbase, Kraken or Phantom</b><span>USDC on Solana</span></button>
-        <button class="pk" type="button" data-jump="pay-usdt"><b>I use another exchange or wallet</b><span>USDT on TRON</span></button>
-      </div>
-      <p class="note center small">Not sure? <a class="nw" href="https://t.me/dojunkimmm">Message me on Telegram</a> and I'll help you choose.</p>
-    </div>
-  </section>
-
-  <section class="band tint">
-    <div class="in methods">
-      <article class="m" id="pay-wise">
-        <div class="mh"><h3>Wise</h3><span class="tag">Card or bank transfer</span></div>
+</section>
+<section data-view="payment" class="inner" hidden>
+<a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a><h1>How to pay</h1><p class="lead">The intro is free. For all other lessons, wait for confirmation before paying.</p>
+<div class="reading">
+<div class="totals"><span>1 lesson <strong>$30</strong></span><span>4 lessons <strong>$110</strong></span></div>
+<h2>Payment methods</h2><div class="panel"><details name="method" id="pay-wise"><summary><span>Wise<span class="tag">Card or bank transfer</span></span></summary><div class="guide">
         <ol class="ms">
-          <li>Book your time on <a href="https://cal.com/dojunkim">my calendar</a>.</li>
-          <li>Message me “Wise” on <a href="https://t.me/dojunkimmm">Telegram</a> or WhatsApp.</li>
+          
+          <li>Ask for Wise when you arrange your lesson.</li>
           <li>I'll send you a Wise payment link for your session.</li>
           <li>Open the link and pay with your card or bank account.</li>
           <li>Send me a screenshot of the payment. Done!</li>
         </ol>
-        <a class="btn tg" href="https://t.me/dojunkimmm">Ask for a Wise link on Telegram</a>
-      </article>
-
-      <article class="m" id="pay-paypal">
-        <div class="mh"><h3>PayPal</h3><span class="tag">PayPal balance or card</span></div>
+        
+      </div></details>
+<details name="method" id="pay-paypal"><summary><span>PayPal<span class="tag">PayPal balance or card</span></span></summary><div class="guide">
         <ol class="ms">
-          <li>Book your time on <a href="https://cal.com/dojunkim">my calendar</a>.</li>
-          <li>Message me “PayPal” on <a href="https://t.me/dojunkimmm">Telegram</a> or WhatsApp.</li>
+          
+          <li>Ask for PayPal when you arrange your lesson.</li>
           <li>I'll send you a PayPal payment request.</li>
           <li>Open it and pay with your PayPal balance or card.</li>
           <li>Send me a screenshot of the payment. Done!</li>
         </ol>
-        <a class="btn tg" href="https://t.me/dojunkimmm">Ask for a PayPal request on Telegram</a>
-      </article>
-
-      <article class="m" id="pay-binance">
-        <div class="mh"><h3>Binance Pay</h3><span class="tag">Free and instant between Binance accounts</span></div>
+        
+      </div></details>
+<details name="method" id="pay-binance"><summary><span>Binance Pay<span class="tag">Free and instant between Binance accounts</span></span></summary><div class="guide">
         <div class="kv"><span>Binance ID</span><code id="v-uid">1218820803</code><button class="cp" type="button" data-copy="1218820803">Copy</button></div>
         <div class="kv"><span>Name you'll see</span><code>User-a2dc8</code></div>
         <ol class="ms">
           <li>Open the Binance app and tap <b>Pay</b>, then <b>Send</b>.</li>
           <li>Choose <b>Binance ID</b> and paste <b>1218820803</b>.</li>
           <li>Check that the name shows <b class="nw">User-a2dc8</b>.</li>
-          <li>Choose USDT or USDC and enter the price, for example 25.</li>
+          <li>Choose USDT or USDC and enter the price, for example 30.</li>
           <li>Confirm with your Pay PIN, then send me a screenshot.</li>
         </ol>
-      </article>
-
-      <article class="m" id="pay-usdc">
-        <div class="mh"><h3>USDC on Solana</h3><span class="tag warn">Network: Solana only</span></div>
+      </div></details>
+<details name="method" id="pay-usdc"><summary><span>USDC on Solana<span class="tag warn">Network: Solana only</span></span></summary><div class="guide">
         <div class="addr">
           <div>
             <div class="kv"><span>USDC address</span><code>ERdjVQioGy19PgQb5YoBo5uQYAXVaaiMdDzBpGLg7tPv</code><button class="cp" type="button" data-copy="ERdjVQioGy19PgQb5YoBo5uQYAXVaaiMdDzBpGLg7tPv">Copy</button></div>
@@ -489,14 +166,12 @@ h1{font-size:28px}
           <li>In Coinbase, Kraken, Phantom or your wallet, choose <b>Send</b> or <b>Withdraw</b>, then <b>USDC</b>.</li>
           <li>For the network, choose <b>Solana</b>.</li>
           <li>Paste the address above and check the first and last 4 characters.</li>
-          <li>Enter the price, for example 25&nbsp;USDC. If your app adds a fee, please make sure the full price arrives.</li>
+          <li>Enter the price, for example 30&nbsp;USDC. If your app adds a fee, please make sure the full price arrives.</li>
           <li>Send, then message me a screenshot or the transaction ID (TxID).</li>
         </ol>
         <p class="alert">Please use the <b>Solana</b> network only. Not Ethereum, Base or any other network. Crypto sent on the wrong network can't be recovered.</p>
-      </article>
-
-      <article class="m" id="pay-usdt">
-        <div class="mh"><h3>USDT on TRON</h3><span class="tag warn">Network: TRON (TRC20) only</span></div>
+      </div></details>
+<details name="method" id="pay-usdt"><summary><span>USDT on TRON<span class="tag warn">Network: TRON (TRC20) only</span></span></summary><div class="guide">
         <div class="addr">
           <div>
             <div class="kv"><span>USDT address</span><code>TN5TNrsUbbBamY81PwBtA2PxXD52hnCL1e</code><button class="cp" type="button" data-copy="TN5TNrsUbbBamY81PwBtA2PxXD52hnCL1e">Copy</button></div>
@@ -508,79 +183,36 @@ h1{font-size:28px}
           <li>In your exchange or wallet, choose <b>Send</b> or <b>Withdraw</b>, then <b>USDT</b>.</li>
           <li>For the network, choose <b>TRON</b>. It may be called TRC20 or TRX.</li>
           <li>Paste the address above and check the first and last 4 characters.</li>
-          <li>Enter the price, for example 25&nbsp;USDT. If your app adds a fee, please make sure the full price arrives.</li>
+          <li>Enter the price, for example 30&nbsp;USDT. If your app adds a fee, please make sure the full price arrives.</li>
           <li>Send, then message me a screenshot or the transaction ID (TxID).</li>
         </ol>
         <p class="alert">Please use the <b>TRON (TRC20)</b> network only. Not Ethereum (ERC20), BNB Smart Chain (BEP20) or any other network. Crypto sent on the wrong network can't be recovered.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="band paper">
-    <div class="in">
-      <h2 class="center">After you pay</h2>
-      <ol class="steps">
-        <li><span class="num">1</span><h4>Send me proof</h4><p>A screenshot, or the transaction ID for crypto, on Telegram or WhatsApp.</p><a class="go" href="https://t.me/dojunkimmm">Send it on Telegram</a></li>
-        <li><span class="num">2</span><h4>I confirm your spot</h4><p>I'll reply as soon as I see the payment.</p></li>
-        <li><span class="num">3</span><h4>Join on Zoom</h4><p>Your Zoom link arrives by email right after booking.</p></li>
-      </ol>
-      <ul class="good">
-        <li><b>Crypto amounts:</b> 1&nbsp;USDT or 1&nbsp;USDC is about 1 US dollar, so a $25 session is 25&nbsp;USDT or 25&nbsp;USDC.</li>
+      </div></details></div>
+  
+<h2>After payment</h2>
+<p>Send a screenshot or transaction ID in the same conversation you used to book. I’ll confirm your spot and send your Zoom link.</p>
+<div class="panel"><details><summary>Fees &amp; booking terms</summary><ul class="good">
+        <li><b>Crypto amounts:</b> 1&nbsp;USDT or 1&nbsp;USDC is about 1 US dollar, so a $30 session is 30&nbsp;USDT or 30&nbsp;USDC.</li>
         <li><b>Fees:</b> your bank, PayPal or exchange may add a small fee. Please make sure the full price arrives.</li>
-        <li><b>4-conversation pack:</b> pay $90 once and use the four sessions within 6&nbsp;weeks.</li>
+        <li><b>4-conversation pack:</b> pay $110 once and use the four sessions within 6&nbsp;weeks.</li>
         <li><b>Rescheduling:</b> free up to 24&nbsp;hours before your session.</li>
-      </ul>
-    </div>
-  </section>
+      </ul></details></div>
+
+<a class="textlink" href="#conversation">Lessons &amp; pricing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
 </div>
-
+</section>
 </main>
-
-<footer class="foot blue">
-  <div class="in">
-    <div>
-      <a class="logo" href="#">Dojun Kim</a>
-      <p class="bye"><span>같이 이야기해요!</span> Let's talk soon.</p>
-    </div>
-    <dl class="contact">
-      <dt>WhatsApp</dt><dd>@dojunkim</dd>
-      <dt>Telegram</dt><dd><a href="https://t.me/dojunkimmm">@dojunkimmm</a></dd>
-      <dt>TikTok</dt><dd>Send me a message</dd>
-    </dl>
-    <p class="copy">© 2026 Dojun Kim</p>
-  </div>
-</footer>
-
-<script>
-{
-  const views = [...document.querySelectorAll('[data-view]')];
-  const links = [...document.querySelectorAll('.nav a[data-to]')];
-  const show = () => {
-    const h = location.hash.slice(1);
-    const want = h === 'lessons' ? 'conversation' : h;
-    const name = views.some(v => v.dataset.view === want) ? want : 'home';
-    views.forEach(v => { v.hidden = v.dataset.view !== name; });
-    links.forEach(a => a.classList.toggle('cur', a.dataset.to === name));
-    window.scrollTo(0, 0);
-  };
-  addEventListener('hashchange', show);
-  show();
-  document.querySelectorAll('[data-jump]').forEach(b => b.addEventListener('click', () => {
-    const t = document.getElementById(b.dataset.jump);
-    if (t) t.scrollIntoView({behavior: 'smooth', block: 'start'});
-  }));
-  document.querySelectorAll('.cp').forEach(b => b.addEventListener('click', async () => {
-    const text = b.dataset.copy;
-    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied!'; b.classList.add('ok'); }
-    catch (e) {
-      const code = b.parentElement.querySelector('code');
-      const r = document.createRange(); r.selectNodeContents(code);
-      const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
-      b.textContent = 'Press Ctrl+C';
-    }
-    setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('ok'); }, 1800);
-  }));
-}
-</script>
-</body>
-</html>
+<footer class="wrap"><span>© 2026 Dojun Kim</span><nav aria-label="Footer"><a href="#">Home</a><a href="#conversation">Lessons &amp; pricing</a><a href="#schedule">Schedule</a><a href="#textbooks">Free textbooks</a><a href="#payment">How to pay</a></nav><span>Seoul, Korea</span></footer>
+<dialog aria-labelledby="request-title">
+<div class="modal-head"><h2 id="request-title">Request a lesson</h2><button class="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+<form>
+<label>Lesson<select name="lesson"><option>Free intro · 20 min</option><option>Single lesson · 50 min</option><option>4 lessons · 50 min each</option></select></label>
+<label>Preferred date and time <span id="request-zone"></span><input type="datetime-local" name="when" required></label>
+<p class="hint"><a href="#schedule">Check the weekly schedule</a></p>
+<button class="btn" type="submit">Copy request <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button class="textlink" type="submit" name="shareRequest" hidden>Share request <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10H4v10h16V10h-1M12 14V3m-4 4 4-4 4 4"/></svg></button>
+<p class="response" role="status">Send your request to Dojun to confirm the time.</p>
+<textarea hidden aria-label="Request to copy" rows="4" readonly></textarea>
+</form>
+</dialog>
+</body></html>
