@@ -117,13 +117,19 @@ const scheduleView = typeof document==='undefined'?null:(()=>{
   document.addEventListener('visibilitychange',()=>{
     if(!document.hidden && !select.closest('section').hidden)render()
   })
-  function requestTime(value){
+  function requestTime(value,duration=20){
     const local=Date.parse(value+'Z')
     if(!Number.isFinite(local))return {error:'Choose a date and time.'}
     const candidates=clock.resolve(local,zone)
     if(!candidates.length)return {error:'The clocks change at this time. Choose another time.'}
     if(candidates.length>1)return {error:'This hour occurs twice. Select Korea (KST) on Schedule to specify the exact time.'}
     const t=candidates[0],kst=clock.wall(t,seoul)
+    if(t<=Date.now())return {error:'That time has passed. Try a future date or leave the time blank.'}
+    const d=new Date(kst),start=d.getUTCHours()*60+d.getUTCMinutes()
+    const {hours:[open,close],booked}=hours[(d.getUTCDay()+6)%7]
+    if(start<open||start+duration>close||booked.some(([a,b])=>start<b&&start+duration>a)){
+      return {error:'That time doesn’t fit a '+duration+'-minute session. Check my schedule or leave it blank.'}
+    }
     const stamp=v=>clock.fullDate.format(v)+', '+clock.time.format(v)
     return {text:(zone===seoul?'':stamp(local)+' ('+zone+', '+clock.utcLabel(local-t)+')\nSeoul: ')+stamp(kst)+' (KST)'}
   }

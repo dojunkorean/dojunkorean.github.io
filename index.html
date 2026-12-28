@@ -17,33 +17,107 @@
 <meta name="description" content="Relaxed 1:1 Korean conversation on Zoom with Dojun Kim. Gentle corrections, any level, free intro. Free Everyday Korean textbooks Lv.1 to Lv.4.">
 
 
-<meta name="theme-color" content="#0c2943">
+<meta name="theme-color" content="#fffaf3">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="warm.css">
 <script type="application/json" id="teaching-hours">[{"hours":[1080,1320],"booked":[[1080,1130]]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[1080,1320],"booked":[]},{"hours":[600,1080],"booked":[[900,950]]},{"hours":[600,1080],"booked":[[660,710]]}]</script>
-<script src="schedule.js" defer></script>
-<script src="site.js" defer></script>
+<script src="schedule.js?v=class-intro-1" defer></script>
+<script src="site.js?v=class-intro-1" defer></script>
 </head>
 <body>
 <header class="mast"><div class="wrap">
 <a class="brand" href="#" aria-label="Dojun Kim home"><svg viewBox="0 0 44 32" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M0 1h8a15 15 0 0 1 0 30H0V1Zm7 7v16h1a8 8 0 0 0 0-16Z"/><path d="M24 1h6v10L37 1h7L34 15.5 44 31h-8l-6-10v10h-6Z"/></svg>Dojun Kim</a>
-<nav aria-label="Main"><a href="#conversation">Lessons &amp; pricing</a><a href="#schedule">Schedule</a><a href="#textbooks">Free textbooks</a><a href="#payment">How to pay</a></nav>
-<div class="actions"><a href="https://www.youtube.com/@Dojun_Kim">YouTube <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5H7m12 0v12"/></svg></a><button id="share" aria-label="Share this page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10H4v10h16V10h-1M12 14V3m-4 4 4-4 4 4"/></svg></button></div>
+<nav aria-label="Main"><a href="#conversation">Lessons &amp; pricing</a><a href="#schedule">Schedule</a><a href="#textbooks">Free textbooks</a></nav>
+<div class="actions"><a href="#conversation">Lessons &amp; pricing</a><button id="share" aria-label="Share this page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10H4v10h16V10h-1M12 14V3m-4 4 4-4 4 4"/></svg></button></div>
 <output role="status"></output>
 </div></header>
 <main>
 <section data-view="home">
-<div class="hero"><div class="wrap">
-<div class="intro"><div class="kicker">1:1 lessons on Zoom</div>
-<h1>Korean<br><span>with Dojun</span></h1>
-<p>Practice real conversations at your own pace.</p></div>
-<div class="photo"><img src="images/hero-beach.jpg" alt="Dojun Kim by the sea" width="720" height="720"></div>
-</div></div>
-<div class="wrap hub">
-<div class="welcome"><h2>New to my lessons?</h2>
-<p>Meet me on Zoom to check your level and talk about what you’d like to practice.</p>
-<button class="btn" data-request="0">Request a free intro <span>20 min <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>
+<div class="first wrap">
+  <div class="portrait">
+    <picture><source media="(max-width:740px)" srcset="images/beach-wide.jpg"><img src="images/hero-beach.jpg" width="720" height="720" alt="Dojun smiling by the sea" fetchpriority="high"></picture>
+    <svg class="hello" viewBox="0 0 161 112" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <g transform="rotate(-9 54 33)">
+      <path d="M20 12C7 10 1 34 16 33C29 33 33 11 18 12M40 6L38 39M40 21L52 19M17 43L16 56Q31 56 47 53M65 10L64 31L87 28M84 14L97 13M85 22L97 21M99 6L97 33M83 38C64 40 70 59 86 56C104 53 102 36 83 38M120 11L115 42M113 53L113 54"/>
+      </g><path d="M70 72Q84 101 141 92M126 82L143 92L130 106" stroke-width="3"/>
+    </svg>
+  </div>
+  <div class="greeting">
+    <div class="format">1:1 Korean lessons on Zoom</div>
+    <h1>Hi, I’m Dojun.<br>Let’s talk in <span>Korean.<svg aria-hidden="true" viewBox="0 0 180 14" preserveAspectRatio="none"><path d="M3 10Q90 -4 177 5Q179 6 176 8Q105 4 5 14Q0 13 3 10" fill="#f2b661"/></svg></span></h1>
+    <p>Even if all you can say is “hello,” that’s enough. I’ll help you find the words to tell me about your day.</p>
+    <div class="begin"><button class="btn" data-request="0">Try a free 20-minute chat <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><a class="times" href="#schedule"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5H4Q3 5 3 6V20Q3 21 4 21H20Q21 21 21 20V6Q21 5 20 5H6M8 3V7M16 3V7M3 10H21M8 15H9M14 15H15"/></svg> See available times</a></div>
+  </div>
 </div>
-<nav aria-label="Explore" class="directory"><a href="#conversation">Lessons &amp; pricing<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#schedule">Schedule<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#textbooks">Free textbooks<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="#payment">How to pay<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></nav>
+<section class="sample" aria-labelledby="sample-title">
+  <div class="wrap">
+    <div class="sample-intro">
+      <h2 id="sample-title">A peek inside a lesson</h2>
+      <p>Come join me on Zoom for a moment. You’ll hear how we practice, one sentence at a time.</p>
+    </div>
+    <div class="class-film">
+      <div class="film-screen">
+        <video id="lesson-video" width="1920" height="1080" playsinline controls preload="none" poster="lesson/class-cover.jpg" aria-label="Highlights from a one-on-one Korean lesson with Dojun, with Korean and English captions" src="lesson/class-intro.mp4"></video>
+        <div class="mobile-lines" hidden><strong lang="ko"></strong><span></span></div>
+        <button class="film-start" aria-label="Play lesson preview, 22 seconds" aria-controls="lesson-video" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1.5-.87l14 8a1 1 0 0 1 0 1.74l-14 8A1 1 0 0 1 6 20Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+      <div class="film-bar" hidden>
+        <button class="film-toggle" aria-controls="lesson-video" aria-label="Play preview">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="play" d="M6 3L21 12L6 21Z"/><path class="pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>
+        </button>
+        <span class="film-time">0:00 / 0:22</span>
+        <input aria-label="Lesson preview position" type="range" value="0" step="0.1" min="0" max="22.2">
+        <button class="film-sound" aria-controls="lesson-video" aria-label="Mute">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/><path class="muted" d="M16 10l5 5m0-5-5 5"/></svg>
+        </button>
+        <button class="film-full" aria-label="Full screen" aria-controls="lesson-video">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        </button>
+      </div>
+      <p class="film-error" role="status" hidden>Video unavailable. <a href="lesson/class-intro.mp4">Open the lesson video</a></p>
+      <button class="btn film-book" data-request="0" hidden>Try a free 20-minute chat <span aria-hidden="true">→</span></button>
+    </div>
+  </div>
+</section>
+<div class="wrap journey">
+  <section class="lesson">
+    <h2>Our 50 minutes together</h2>
+    <ol>
+      <li><b>30 min</b><div><h3>Talk about your life</h3><p>A new song, your weekend, or the lunch you just had. We’ll start with something you actually want to say.</p></div></li>
+      <li><b>15 min</b><div><h3>Find a more natural way to say it</h3><p>I’ll jot down a few sentences while you talk so you can finish your story. Then we’ll try them again together.</p></div></li>
+      <li><b>5 min</b><div><h3>Take three expressions with you</h3><p>We’ll practice them once more, and I’ll email you your notes so you can use them again.</p></div></li>
+    </ol>
+  </section>
+  <section class="pricing">
+    <h2>Start with a free chat</h2>
+    <p>In our first 20 minutes, we’ll get to know each other and try a little Korean. No prep or payment needed.</p>
+    <button class="btn" data-request="0">Try a free 20-minute chat <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <h3>After your free chat <small>USD</small></h3>
+    <button data-request="1"><span>One lesson<small>50 minutes</small></span><b>$30</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <button data-request="2"><span>4 lessons <em>Save $10</em><small>$27.50 each · Use within 6 weeks</small></span><b>$110</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+    <a class="times" href="#schedule"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5H4Q3 5 3 6V20Q3 21 4 21H20Q21 21 21 20V6Q21 5 20 5H6M8 3V7M16 3V7M3 10H21M8 15H9M14 15H15"/></svg> See available times</a>
+  </section>
+</div>
+<div class="wrap extras">
+  <section>
+    <h2>Before we meet</h2>
+    <div class="panel">
+      <details><summary>Can I start from zero?</summary><p>Yes. We can use English, and I’ll keep a live translator open. Even one word is a good place to start.</p></details>
+      <details><summary>What if I get stuck?</summary><p>Take your time. You can tell me in English, and we’ll turn it into a Korean sentence together. I can type it in the Zoom chat, too.</p></details>
+      <details><summary>How do I book a time?</summary><p>Check <a href="#schedule">my schedule in your time zone</a>, choose a lesson and message me on TikTok or by email. If you email me, I’ll get right back to you. I’ll confirm the time with you before you pay. The 20-minute intro is free.</p></details>
+      <details><summary>What should I bring?</summary><p>Just Zoom, a microphone and a stable connection. You can leave your camera off if that feels more comfortable.</p></details>
+    </div>
+  </section>
+  <section><h2>More from Dojun</h2>
+    <nav class="resources" aria-label="Resources">
+      <a href="#conversation">Lessons &amp; pricing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a href="#textbooks">Free Korean textbooks <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a href="https://www.youtube.com/@Dojun_Kim">Practice on YouTube <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5H7m12 0v12"/></svg></a>
+      <a href="#payment">How to pay <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </nav>
+  </section>
 </div>
 </section>
 <section data-view="schedule" class="inner" hidden>
@@ -74,14 +148,14 @@
 <h2>Choose a lesson</h2>
 <p>Choose a blue time range that fits a 20-minute intro or a 50-minute lesson. I’ll confirm your time before you pay.</p>
 <a class="btn" href="#conversation">Lessons &amp; pricing <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-<button class="textlink" data-request="0">Request a free intro <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button class="textlink" data-request="0">Try a free 20-minute chat <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 </div></div>
 </section>
 <section data-view="conversation" class="inner" hidden>
 <a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a><h1>Lessons &amp; pricing</h1><p class="lead">One-on-one on Zoom · All levels · USD</p>
 <div class="split"><div>
 <div class="rates">
-<button data-request="0"><span>Intro session<small>20 min · Meet and check your level</small></span><b>Free</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<button data-request="0"><span>Intro session<small>20 min · Get to know each other</small></span><b>Free</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 <button data-request="1"><span>Single lesson<small>50 minutes</small></span><b>$30</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 <button data-request="2"><span>4 lessons<small>50 min each · Use within 6 weeks</small><small>$27.50 per lesson</small></span><b>$110</b><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
 </div>
@@ -95,7 +169,7 @@
   </div>
   <h2>Common questions</h2>
   <div class="panel">
-    <details><summary>How do I book?</summary><p>Choose a lesson and send me your preferred date and time. Your request includes both your selected time zone and Seoul time. Please wait for me to confirm your time before paying.</p></details>
+    <details><summary>How do I book?</summary><p>Choose a lesson, add a time if you have one and send me your request on TikTok or by email. If you choose a time outside Korea, the message shows it in your time zone and mine. Please wait for me to confirm your time before paying.</p></details>
     
         <details><summary>I'm a total beginner. Is that okay?</summary><p>Yes! We keep it simple, and a live translator stays open the whole time, so you'll always understand what we're saying.</p></details>
         <details><summary>Will you correct my mistakes?</summary><p>Yes, gently. I don't stop you every sentence. I note a few things while we talk and go over them together, so the conversation keeps flowing.</p></details>
@@ -107,7 +181,7 @@
       
   </div>
 
-<button class="btn" data-request="0">Request a free intro <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+<button class="btn" data-request="0">Try a free 20-minute chat <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </section>
 <section data-view="textbooks" class="inner" hidden>
 <a href="#" class="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Home</a><h1>Free textbooks</h1><p class="lead">Everyday Korean · Choose a level to download the PDF.</p>
@@ -204,15 +278,20 @@
 </main>
 <footer class="wrap"><span>© 2026 Dojun Kim</span><nav aria-label="Footer"><a href="#">Home</a><a href="#conversation">Lessons &amp; pricing</a><a href="#schedule">Schedule</a><a href="#textbooks">Free textbooks</a><a href="#payment">How to pay</a></nav><span>Seoul, Korea</span></footer>
 <dialog aria-labelledby="request-title">
-<div class="modal-head"><h2 id="request-title">Request a lesson</h2><button class="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+<div class="modal-head"><h2 id="request-title">Let’s meet on Zoom</h2><button class="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
 <form>
-<label>Lesson<select name="lesson"><option>Free intro · 20 min</option><option>Single lesson · 50 min</option><option>4 lessons · 50 min each</option></select></label>
-<label>Preferred date and time <span id="request-zone"></span><input type="datetime-local" name="when" required></label>
-<p class="hint"><a href="#schedule">Check the weekly schedule</a></p>
-<button class="btn" type="submit">Copy request <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
-<button class="textlink" type="submit" name="shareRequest" hidden>Share request <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10H4v10h16V10h-1M12 14V3m-4 4 4-4 4 4"/></svg></button>
-<p class="response" role="status">Send your request to Dojun to confirm the time.</p>
-<textarea hidden aria-label="Request to copy" rows="4" readonly></textarea>
+<label>Lesson<select name="lesson"><option>Free chat · 20 min</option><option>Single lesson · 50 min · $30</option><option>4 lessons · 50 min each · $110</option></select></label>
+<details class="preference"><summary>Add a time (optional)</summary><label>Preferred time <span id="request-zone"></span><input type="datetime-local" name="when"></label>
+<p class="hint"><a href="#schedule">See available times</a></p></details>
+
+<textarea aria-label="Your message" rows="4" readonly></textarea>
+<a id="tiktok" href="https://www.tiktok.com/@dojun___" rel="noopener noreferrer" target="_blank">Copy &amp; open TikTok <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5H7m12 0v12"/></svg></a>
+<button class="btn" type="submit">Email Dojun <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+
+<p class="email-note">Email me and I’ll get right back to you.</p>
+<p class="response" role="status"></p>
+<div class="mail-fallback">dntjr500004@gmail.com<button type="button" id="copy-address">Copy email</button></div>
+
 </form>
 </dialog>
 </body></html>
