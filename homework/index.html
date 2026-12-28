@@ -557,13 +557,13 @@ html.ui.sv:not(.nosb) #hdr{display:flex;align-items:center;gap:14px;position:sti
 .wbs{display:grid;gap:4px;padding:6px 6px 6px 0}
 .wb{display:flex;align-items:center;gap:7px;min-height:28px;padding:0 8px;border:1px solid #cfd3da;border-radius:6px;background:#fff;color:var(--ink);font:inherit;font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}
 .wb>svg{width:15px;height:15px}
-.past .wb{background:#e3e6ea;border-color:#e3e6ea;color:#50555f}.past .wb:hover{background:#d8dce1}.past.on .wb{background:#d3d7de;border-color:#d3d7de;color:var(--ink)}.past.on .wb[aria-pressed=true]{border-color:var(--ink)}
+.past .wb{background:#eceef1;border-color:#cdd1d8;color:var(--ink)}.past .wb:hover{background:#dfe2e7}.past.on .wb{background:#d3d7de;border-color:#d3d7de;color:var(--ink)}.past.on .wb[aria-pressed=true]{border-color:var(--ink)}
 .now .wb{background:var(--sun);border-color:var(--sun);color:var(--ink)}.now .wb:hover{background:#f7c625}
 .wb[aria-pressed=true],.wb[aria-pressed=true]:hover{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .d8{position:relative;display:grid;place-items:center;min-height:54px}
 .d8 b{font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;min-width:28px;line-height:26px;border-radius:5px;text-align:center}
 .d8.o b{color:#a0a5af}.d8.t b{background:var(--ink);color:#fff;font-weight:700}
-.d8 i{position:absolute;bottom:6px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ink)}.d8 i.ok{background:var(--ok)}.d8 i.no{background:var(--red)}
+.d8 i{position:absolute;bottom:3px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;line-height:12px;font-weight:700}.d8 i.ok{color:var(--ok)}.d8 i.lt{color:var(--red)}
 .wkh h1{margin-right:0}
 .tps1{display:block;font-weight:500;font-size:13px;color:var(--mute);margin-top:2px}
 .sd .dy{display:none}.one1 .rw .mi{display:inline}
@@ -582,6 +582,16 @@ html.ui .rpd summary{justify-content:flex-start;gap:12px;min-height:44px}html.ui
 .rcp>h2{font-size:15px}.odl{margin-top:34px}.odl h2{color:var(--red)}
 .ph1{display:none}
 html.sv button,html.sv a,html.sv summary{touch-action:manipulation}
+html.sv #hdr .lat{border-color:transparent;background:none;color:var(--mute)}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:60px;padding:10px 18px;margin-bottom:18px;border:0;border-radius:10px;background:var(--ink);color:#fff;font:inherit;text-align:start;cursor:pointer}.cta:hover{background:#33373f}.cta b{display:block;font-size:16px;font-weight:700}.cta>span>span{font-size:14px;color:#cfd3da}
+.okl{margin:3px 0 0!important;color:var(--ok);font-size:13px;font-weight:600}.svd{margin:-12px 0 16px;font-size:13px;color:var(--mute)}.sv .slot label.no.ok{color:var(--ok);font-weight:700}
+.wh3{display:flex;align-items:center;justify-content:space-between;min-height:36px;margin:8px 0 0;font-size:13px;font-weight:600;color:var(--mute)}.wh3+.qe2{margin-top:0}.sv .cmt{padding-left:0}
+.hbt{border:0;background:none;padding:4px 0;min-height:36px;color:#2b62d9;font:inherit;font-size:14px;font-weight:600;cursor:pointer}.hnt{margin:2px 0 4px;color:var(--mute);font-size:14px}.hnt b{color:var(--ink);font-size:16px;letter-spacing:.02em;white-space:pre}
+.fx0,.fx1{display:block}.fx0 small,.fx1 small{display:inline-block;width:32px;color:var(--mute);font-size:12px;font-weight:500}.fx1 b{color:var(--ok)}.fx0 s{margin-right:0!important}.fx0{font-weight:500}.rp .fx0 small,.rp .fx1 small{display:none}
+.sv .q{align-items:start}.sv .q .no{line-height:38px}.sv .q>span:last-child .sq{margin-top:10px}
+.od1{color:var(--red);font-weight:600;text-decoration:none}a.od1{text-decoration:underline;text-underline-offset:3px}.odl:focus{outline:0}
+html.ui .pf[aria-pressed=true]:hover:not(:disabled){background:var(--ok)}.sv .ans{color:var(--mute)}.sv .ans b{color:var(--ink);font-size:16px}html.sv #toast{width:max-content}
+.okv{padding:0 2px;font-weight:700;color:var(--ok)}.qe2 .hbt{color:var(--mute);font-weight:500}.hnt span.ko{font-size:14px}
 /* 푸는 화면 */
 .one{max-width:680px}.one.w{max-width:none}
 .sv .th{margin-bottom:4px}
@@ -640,13 +650,13 @@ html.sv #side{position:static!important;padding:0!important;border:0!important;d
 html.ui.sv:not(.nosb) #hdr{padding:7px 16px;gap:12px}.rgw,.rgw .ring{width:50px;height:50px}.rgw b{font-size:14px}
 .w8{margin-bottom:22px}
 html.ui.sv:not(.nosb):not(.det) #hdr{display:none}
-html.sv .band{padding:calc(14px + env(safe-area-inset-top)) 16px 96px}
+html.sv .band{padding:calc(14px + env(safe-area-inset-top)) 16px 120px}
 /* 한 주 = 두 줄: 날짜 / 버튼, 오른쪽에 진행률 */
 .w8{margin-inline:-8px}.wh8{padding:0 64px 0 8px}
 .wr8{grid-template-columns:minmax(0,1fr) 48px;gap:0 8px;padding:4px 8px}
 .dys{grid-column:1;grid-row:1}.wbs{grid-column:1;grid-row:2;grid-template-columns:1fr 1fr;gap:6px;padding:0 0 8px}.wbs:empty{display:none}
 .wr8>.pg,.wr8>span:last-child{grid-column:2;grid-row:1/3}
-.d8{min-height:44px}.d8 b{font-size:15px;min-width:30px;line-height:28px}.d8 i{bottom:1px}
+.d8{min-height:50px;align-items:start;padding-top:5px}.d8 b{font-size:15px;min-width:30px;line-height:28px}.d8 i{bottom:3px}
 .wb{min-height:42px;padding:0 9px;font-size:13px;border-radius:8px}.wb>svg{width:16px;height:16px}
 .wr8 .pg{width:48px;height:48px}.wr8 .pg b{font-size:13.5px}.wr8 .pg small{font-size:9px}
 .ph1{display:block}.hwl .rw{min-height:62px;gap:14px}.hwl .sq{width:22px;height:22px}.hwl .tt1{font-size:16px}.sv .sx{font-size:14px}
@@ -654,7 +664,8 @@ html.sv .band{padding:calc(14px + env(safe-area-inset-top)) 16px 96px}
 .sv .monly{margin-top:8px}html.sv .monly .btn{border-color:transparent;background:none;color:var(--mute);padding:0 8px;margin-left:-8px;font-weight:500}
 /* 글자를 쓰는 동안은 아래 메뉴를 숨겨 자리를 넓힘 */
 html.sv:has(#app input[data-text]:not([readonly]):focus) #side nav{display:none}
-html.sv .wph label.ph:not(:has(img)){aspect-ratio:auto;min-height:132px}
+html.sv .wph .slot{grid-template-columns:104px minmax(0,1fr);gap:4px 14px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}
+html.sv .wph .slot .ph{grid-row:1/3;width:104px;height:104px;aspect-ratio:auto}html.sv .wph .slot label.no{display:block;align-self:end}html.sv .wph .slot input{align-self:start}
 .sv .one .actions .btn.pri{flex:1 1 100%;min-height:48px;font-size:16px}
 html.sv #pv{padding:7px 16px}
 .sv .kd{display:none}.sv .rw .mi{display:none}.sv .rw .dy{display:none}.sv .sx{min-width:0}
@@ -753,12 +764,14 @@ function st(h,s){const x=S.subs[K(h,s)],f=S.fb[K(h,s)];
   const du=dueOf(h,s);if(du&&du<today())return req(h)?'late':'skip';return 'wait'}
 const src=it=>{const u=String(it.url||'');if(u.startsWith('https://')||u.startsWith('/_blob/'))return u;return it.asset?'/_blob/'+encodeURIComponent(it.asset):''};
 const ready=(h,its)=>ws(h)?its.every(it=>norm(it.text)):its.every(it=>String(it.text||'').trim()&&(h.kind!=='photo'||src(it)));
-function filled(h,s){return items(h,s).filter(it=>ws(h)?norm(it.text):String(it.text||'').trim()&&(h.kind!=='photo'||src(it))).length}
+const one=(h,it)=>!!(ws(h)?norm(it.text):String(it.text||'').trim()&&(h.kind!=='photo'||src(it)));
+function filled(h,s){return items(h,s).filter(it=>one(h,it)).length}
 function prog(h,s){if(st(h,s)==='done')return 1;const n=items(h,s).length;if(!n)return 0;
   if(ws(h)){const sc=score(h,s);return sc?sc.k/sc.n:filled(h,s)/n}
   const x=S.subs[K(h,s)];return x&&x.submitted?1:filled(h,s)/n}
 const bar=(p,ok)=>`<div class="bar${ok?' ok':''}"><i style="width:${Math.round(p*100)}%"></i></div>`;
-function live(h,s){const n=items(h,s).length,f=filled(h,s);return `<div class="pr live" data-k="${esc(K(h,s))}">${bar(n?f/n:0,f===n)}<span>${f} / ${n}</span></div>`}
+function live(h,s){const n=items(h,s).length,f=filled(h,s);return `<div class="pr live" data-k="${esc(K(h,s))}">${bar(n?f/n:0,false)}<span>${f} / ${n}${!ws(h)&&n&&f===n?', not sent yet':''}</span></div>`}
+const leftMin=(h,s)=>Math.ceil(mins(h)*(1-Math.min(.9,prog(h,s))));
 function rel(h,s){if(s){const x=st(h,s);if(x==='done'||x==='sent'||x==='skip')return ''}const d=dLeft(h,s),t=T();if(d==null)return '';
   if(d<0)return t?`${-d}일 지남`:'Overdue';if(d===0)return t?'오늘 마감':'Due today';if(d===1)return t?'내일 마감':'Due tomorrow';return t?`D-${d}`:`${d} days left`}
 const relTag=(h,s)=>{const r=rel(h,s),d=dLeft(h,s);return r?`<span class="rel${d!=null&&d<=1?' hot':''}">${r}</span>`:''};
@@ -767,7 +780,7 @@ function focusWeek(){return ymd(monday(new Date()))}
 function setFocus(){const n=new Date();S.week=focusWeek();S.month=new Date(n.getFullYear(),n.getMonth(),1)}
 const cta=(h,s)=>{const x=st(h,s);return x==='retry'?'Fix it':x==='sent'||x==='done'?'View':prog(h,s)>0?'Continue':'Start'};
 function left(h,s){return items(h,s).length-filled(h,s)}
-function btnLbl(h,s){const r=ready(h,items(h,s));if(ws(h))return r?(score(h,s)?'Check again':'Check'):`${left(h,s)} left`;return r?'Send':`${left(h,s)} left`}
+function btnLbl(h,s){const r=ready(h,items(h,s));if(ws(h))return r?(score(h,s)?'Check again':'Check'):`${left(h,s)} left`;return r?'Send to Dojun':`${left(h,s)} left`}
 /* dueDay: 0=일 … 6=토 (Date#getDay). WEEK = display order 월~일 */
 const DAYS=['일','월','화','수','목','금','토'],WEEK=[1,2,3,4,5,6,0];
 const dOff=d=>((+d)+6)%7;
@@ -793,7 +806,9 @@ function saveStatus(){
     retry.onclick=()=>failed.forEach(([path,p])=>{if(p.failed)queue(path,p.data,0)});
     s.append(retry);return
   }
-  if(Object.values(P).some(p=>p.pending)){s.textContent=T()?'저장 중…':'Saving…';return}
+  const v=T()?null:document.querySelector('#app .svd'),pend=Object.values(P).some(p=>p.pending);
+  if(v){v.textContent=pend?'Saving…':'Draft saved';s.textContent='';return}
+  if(pend){s.textContent=T()?'저장 중…':'Saving…';return}
   s.textContent=T()?'저장됨':'Saved';saveT=setTimeout(()=>s.textContent='',1500)
 }
 const unsaved=()=>Object.values(P).some(p=>p.pending||p.failed);
@@ -985,7 +1000,7 @@ function tWrite(h,s){const its=items(h,s),fi=fbItems(h,s),at=subAt(h,s);
   <p class="ko said">${String(it.text||'').trim()?esc(it.text):'<span class="mute">–</span>'}</p>
   <input class="ko" id="fx-${i}" data-fb="fix" data-i="${i}" value="${esc(fi[i].fix)}" aria-label="고친 문장 ${i+1}" placeholder="고친 문장" autocomplete="off">
   <input id="fn-${i}" data-fb="note" data-i="${i}" value="${esc(fi[i].note)}" aria-label="코멘트 ${i+1}" placeholder="코멘트" autocomplete="off">
-  <button class="btn pf" data-act="perfect" data-i="${i}" aria-pressed="${fi[i].note==='Perfect!'&&!fi[i].fix}">Perfect!</button></div>`).join('')}</div>
+  <div class="chips"><button class="btn pf" data-act="perfect" data-i="${i}" aria-pressed="${fi[i].note==='Perfect!'&&!fi[i].fix}">Perfect!</button><button class="btn pf" data-act="sug" data-i="${i}" aria-pressed="${!!fi[i].sug}" title="학생 문장도 맞고, 고친 문장은 다른 표현일 때">맞음, 제안</button></div></div>`).join('')}</div>
   ${tSend(h,s)}
 `}
 const dueBox=(h,s)=>rcpt(h).length?`<section><h2 style="padding-bottom:8px">기한</h2><ul class="dl">${rcpt(h).map(x=>`<li${x===s?' class="on"':''}>${esc(sname(x))}${dd(`data-edit="due:${esc(x)}"`,dueOf(h,x),sname(x)+' 기한')}</li>`).join('')}</ul></section>`:'';
@@ -1294,6 +1309,9 @@ function sAct(a,d){
   if(a==='nav'){S.sy=null;S.sf='';S.wt='';S.det={};setFocus();S.sp=SP.includes(d.p)?d.p:'home';sGo(null)}
   else if(a==='sf'){S.sf=d.k;render()}
   else if(a==='tmonth'){const n=+d.n,t=new Date();S.month=n?new Date(S.month.getFullYear(),S.month.getMonth()+n,1):new Date(t.getFullYear(),t.getMonth(),1);if(!n){S.week=focusWeek();S.wt=''}render()}
+  else if(a==='hen'){HE[d.k]=!HE[d.k];Object.keys(RV).forEach(k=>{if(k.startsWith(d.k))delete RV[k]});render()}
+  else if(a==='rev'){RV[d.k]=1;render()}
+  else if(a==='hint'){HT[d.k]=1;const f=document.activeElement;if(f&&f!==document.body)f.blur();render()}
   else if(a==='swp'){S.week=d.w;S.det={};render();window.scrollTo(0,0)}
   else if(a==='swk'&&compact()){/* 휴대폰: 그 주의 Homework / Review Notes 화면으로 이동 */S.week=d.w;S.wt='';S.sy=null;S.sp=d.v==='note'?'notes':'hw';sGo(null)}
   else if(a==='swk'){/* 날짜 = 둘 다, 버튼 = 그것만. 켜진 버튼을 다시 누르면 둘 다 */
@@ -1334,25 +1352,25 @@ function ringWeek(me){const f=focusWeek();if(wkHw(me,f).length)return f;return [
 /* 다음에 할 숙제: 이번 주 것부터, 그다음 밀린 것 */
 function nextHw(me,not){const w=ringWeek(me),l=myTodo(me).filter(x=>x.id!==not);return l.find(x=>studentWeek(x,me)===w)||l[0]}
 function sTop(me){if(!me){if(hdr.__h){hdr.__h='';hdr.innerHTML=''}return}
-  const w=ringWeek(me),l=wkHw(me,w),n=l.filter(h=>didIt(h,me)).length,t=l.length,p=t?Math.round(n/t*100):0,op=S.open&&S.open.h;
+  const op=S.open&&S.open.h,oh=op&&S.hw.find(x=>x.id===op),w=oh?studentWeek(oh,me):ringWeek(me),fin=!oh||didIt(oh,me),l=wkHw(me,w),n=l.filter(h=>didIt(h,me)).length,t=l.length,p=t?Math.round(n/t*100):0;
   const nx=nextHw(me,op);
   const html=`<div class="rgw">${ring(n,t,n===t&&t?'full':'',t?`${n} of ${t} done`:'No homework')}<b aria-hidden="true">${t?p+'<small>%</small>':'–'}</b></div>
   <div class="rgt"><b>${eW(w)}</b><span>${!t?'No homework':n===t?'All done':`${n} of ${t} done`}</span></div>
-  ${nx?`<button class="btn pri" data-act="open" data-h="${esc(nx.id)}" data-s="${esc(me)}" title="${esc(cardTitle(nx))}">${op?'Next':cta(nx,me)==='Start'?'Start':'Continue'}${TI.next}</button>`:''}`;
+  ${nx?`<button class="btn${fin?' pri':' lat'}" data-act="open" data-h="${esc(nx.id)}" data-s="${esc(me)}" title="${esc(cardTitle(nx))}">${op?fin?'Next':'Do later':cta(nx,me)==='Start'?'Start':'Continue'}${TI.next}</button>`:''}`;
   if(hdr.__h!==html){hdr.__h=html;hdr.innerHTML=html}}
 
 function sStx(h,s){const x=st(h,s),sc=ws(h)?score(h,s):null,d=dLeft(h,s),f=filled(h,s);
   const t=x==='sent'?'Sent':x==='done'?(sc?`${sc.k}/${sc.n}`:'Checked'):x==='retry'?`${sc.k}/${sc.n}`:x==='late'?'Overdue':x==='skip'?'Skipped':f?`${f}/${items(h,s).length}`:d==null?'':d===0?'Today':d===1?'Tomorrow':`${d} days`;
   return `<span class="sx s-${x}${x==='wait'&&d!=null&&d<=1?' hot':''}">${t}</span>`}
 const stLbl=(h,s)=>LBL.student[st(h,s)];
-const sRow=(h,s)=>`<li><button class="rw" data-act="open" data-h="${esc(h.id)}" data-s="${esc(s)}" aria-label="${esc(cardTitle(h))}, ${stLbl(h,s)}">${sq2(st(h,s))}<span class="kd">${EK[kOf(h)]}</span><span class="tt1">${esc(cardTitle(h))}<span class="tps1 ph1">${EK[kOf(h)]}, ${mins(h)} min</span></span><span class="ow mi">${mins(h)} min</span>${sStx(h,s)}<span class="dy">${eD(dueOf(h,s))}</span></button></li>`;
+const sRow=(h,s)=>`<li><button class="rw" data-act="open" data-h="${esc(h.id)}" data-s="${esc(s)}" aria-label="${esc(cardTitle(h))}, ${stLbl(h,s)}">${sq2(st(h,s))}<span class="kd">${EK[kOf(h)]}</span><span class="tt1">${esc(cardTitle(h))}<span class="tps1 ph1">${EK[kOf(h)]}, ${!didIt(h,s)&&prog(h,s)>0?`${leftMin(h,s)} min left`:`${mins(h)} min`}</span></span><span class="ow mi">${mins(h)} min</span>${sStx(h,s)}<span class="dy">${eD(dueOf(h,s))}</span></button></li>`;
 
 /* 메인: 왼쪽 달력에서 주를 누르면 오른쪽에 그 주의 노트와 숙제 */
 function sHome(me){return `<div class="mc"><div>${sMonth(me)}</div>${compact()?'':`<div>${sWeek(me,S.week||focusWeek())}</div>`}</div>
   ${S.owner?'':`<div class="monly"><button class="btn" data-act="signout">${TI.out}Sign out</button></div>`}`}
 function sMonth(me){const m=S.month,mo=m.getMonth(),last=new Date(m.getFullYear(),mo+1,0),pre=ymd(m).slice(0,7),rows=[],mine=mineOf(me);
   for(let d=monday(m);d<=last;d=addD(d,7))rows.push(ymd(d));
-  const dot=k=>{const l=mine.filter(h=>dueOf(h,me)===k);return l.length?`<i class="${l.every(h=>didIt(h,me))?'ok':l.some(h=>st(h,me)==='late')?'no':''}"></i>`:''};
+  const dot=k=>{const l=mine.filter(h=>dueOf(h,me)===k);return l.length?`<i class="due ${l.every(h=>didIt(h,me))?'ok':l.some(h=>st(h,me)==='late')?'lt':''}">Due</i>`:''};
   return `<div class="hd"><h1>${m.toLocaleDateString('en-US',{month:'long',year:'numeric'})}</h1>${pre===MP()&&S.week===focusWeek()?'':'<button class="btn" data-act="tmonth" data-n="0">This week</button>'}<div class="wkn"><button class="btn ic" data-act="tmonth" data-n="-1" aria-label="Previous month">${TI.prev}</button><button class="btn ic" data-act="tmonth" data-n="1" aria-label="Next month">${TI.next}</button></div></div>
   <div class="w8"><div class="wh8" aria-hidden="true">${['M','T','W','T','F','S','S',''].map(d=>`<span>${d}</span>`).join('')}</div>
   ${rows.map(w=>{const o=wkP(me,w),{l,n}=o,f=focusWeek(),now=w===f,on=w===S.week,nt=l.some(lesson)||weekRecaps(me,w).length,e=esc(eW(w));
@@ -1364,9 +1382,9 @@ function sMonth(me){const m=S.month,mo=m.getMonth(),last=new Date(m.getFullYear(
 function weekRecaps(me,w){const all=recaps(me),now=w===focusWeek(),a=ymd(addD(pd(w),-7)),b=now?ymd(addD(pd(w),7)):w,l=all.filter(c=>c.date>=a&&c.date<b);
   return l.length||!now?l:all.filter(c=>c.date<b).slice(0,1)}
 function sWeek(me,w){const all=wkHw(me,w),nt=all.filter(lesson),hw=all.filter(h=>!lesson(h)),rc=weekRecaps(me,w);
-  const ds=[...new Set(hw.map(h=>dueOf(h,me)))],left=hw.filter(h=>!didIt(h,me)).reduce((a,h)=>a+mins(h),0),a=pd(w),b=addD(a,6),f=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),t=eW(w),r=`${f(a)} – ${a.getMonth()===b.getMonth()?b.getDate():f(b)}`;
+  const ds=[...new Set(hw.map(h=>dueOf(h,me)))],left=hw.filter(h=>!didIt(h,me)).reduce((a,h)=>a+leftMin(h,me),0),a=pd(w),b=addD(a,6),f=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric'}),t=eW(w),r=`${f(a)} – ${a.getMonth()===b.getMonth()?b.getDate():f(b)}`;
   return `<div class="hd wkh"><h1>${t}</h1>${t===r?'':`<span class="ow">${r}</span>`}</div>
-  ${S.wt==='hw'?'':`<section class="sec"><h2>Review Notes</h2>${nt.length?`<ul class="ls">${nt.map(h=>noteRow(h,me)).join('')}</ul>`:''}${rc.map(c=>`<div class="rcp"><p class="rcd">Class on ${esc(eD(c.date))}</p>${recapBody(c,true)}</div>`).join('')}${nt.length||rc.length?'':nil(w>focusWeek()?'After our next class':'No notes for this week')}</section>`}
+  ${S.wt==='hw'?'':`<section class="sec"><h2>Review Notes</h2>${nt.length?`<ul class="ls">${nt.map(h=>noteRow(h,me)).join('')}</ul>`:''}${rc.map(c=>`<div class="rcp"><p class="rcd">From your ${esc(pd(c.date).toLocaleDateString('en-US',{month:'short',day:'numeric'}))} class</p>${recapBody(c,true)}</div>`).join('')}${nt.length||rc.length?'':nil(w>focusWeek()?'After our next class':'No notes for this week')}</section>`}
   ${S.wt==='note'?'':`<section class="sec one1"><h2>Homework${hw.length&&ds.length===1&&ds[0]?` <span>Due ${eD(ds[0])}</span>`:''}${left?`<span class="rt">${left} min left</span>`:''}</h2>${hw.length?`<ul class="ls${ds.length===1?' sd':''}">${hw.map(h=>sRow(h,me)).join('')}</ul>`:nil('No homework')}</section>`}`}
 const noteRow=(h,me)=>{const t=noteSecs(h).filter(x=>x.no).map(x=>x.t[0]);return `<li><button class="rw" data-act="open" data-h="${esc(h.id)}" data-s="${esc(me)}" aria-label="${esc(cardTitle(h))}, ${stLbl(h,me)}">${sq2(st(h,me))}<span class="tt1">${esc(cardTitle(h))}${t.length?`<span class="tps1">${esc(t.join(', '))}</span>`:''}</span>${TI.next}</button></li>`};
 
@@ -1376,12 +1394,12 @@ function wkPage(me,list,right,body){const f=focusWeek(),w=S.week||f,l=[...new Se
   const go_=(x,n)=>x?`<button class="btn" data-act="swp" data-w="${x}" aria-label="${n?'Next':'Previous'}: ${esc(eW(x))}">${n?'':TI.prev}${esc(eW(x))}${n?TI.next:''}</button>`:'<span></span>';
   return `<div class="wkpg">${go_(l[i-1],0)}${go_(l[i+1],1)}</div><div class="wkt"><div><h1>${t}</h1>${t===r?'':`<p>${r}</p>`}${right?`<p>${right.t}</p>`:''}</div>${right&&right.r||''}</div>${body(w)}`}
 function sHwWeek(me){const tk=S.sp.slice(3),mine=mineOf(me).filter(h=>!tk||trackOf(h)===tk),f=focusWeek(),w=S.week||f,l=wkHw(me,w).filter(h=>!tk||trackOf(h)===tk),n=l.filter(h=>didIt(h,me)).length,o={l,n,t:l.length,full:l.length>0&&n===l.length,late:l.some(h=>st(h,me)==='late')};
-  const od=w===f?mine.filter(h=>studentWeek(h,me)<f&&st(h,me)==='late').sort((a,b)=>dueOf(b,me).localeCompare(dueOf(a,me))):[],left=l.filter(h=>!didIt(h,me)).reduce((a,h)=>a+mins(h),0);
-  return wkPage(me,mine.map(h=>studentWeek(h,me)),l.length?{t:o.full?'All done':`${n} of ${l.length} done, ${left} min left`,r:pRing(o,true)}:null,()=>`${l.length?`<ul class="ls tp0 hwl">${l.map(h=>sRow(h,me)).join('')}</ul>`:nil('No homework')}
-  ${od.length?`<section class="sec odl"><h2>Overdue <span>${od.length}</span></h2><ul class="ls hwl">${od.map(h=>sRow(h,me)).join('')}</ul></section>`:''}`)}
+  const od=w===f?mine.filter(h=>studentWeek(h,me)<f&&st(h,me)==='late').sort((a,b)=>dueOf(b,me).localeCompare(dueOf(a,me))):[],left=l.filter(h=>!didIt(h,me)).reduce((a,h)=>a+leftMin(h,me),0),nx=w===ringWeek(me)?nextHw(me):null,nl=nx?items(nx,me).length-(ws(nx)&&score(nx,me)?score(nx,me).k:filled(nx,me)):0;
+  return wkPage(me,mine.map(h=>studentWeek(h,me)),l.length?{t:(o.full?'All done':w<f?`<span class="od1">${l.length-n} overdue, ${left} min</span>`:`${l.length-n} left, ${left} min`)+(od.length?`, <a class="od1" href="#" data-act="jump" data-target="odl">${od.length} overdue</a>`:''),r:pRing(o,true)}:null,()=>`${nx&&!o.full?`<button class="cta" data-act="open" data-h="${esc(nx.id)}" data-s="${esc(me)}"><span><b>${cta(nx,me)==='Start'?'Start':'Continue'}</b><span>${esc(cardTitle(nx))}${cta(nx,me)==='Start'?`, ${mins(nx)} min`:`, ${nl} left`}</span></span>${TI.next}</button>`:''}${l.length?`<ul class="ls tp0 hwl">${l.map(h=>sRow(h,me)).join('')}</ul>`:nil('No homework')}
+  ${od.length?`<section class="sec odl" id="odl" tabindex="-1"><h2>Overdue <span>${od.length} left, ${od.reduce((a,h)=>a+leftMin(h,me),0)} min</span></h2><ul class="ls hwl">${od.map(h=>sRow(h,me)).join('')}</ul></section>`:''}`)}
 function sNoteWeek(me){const w8=c=>ymd(addD(monday(pd(c.date)),7));
   return wkPage(me,[...mineOf(me).filter(lesson).map(h=>studentWeek(h,me)),...recaps(me).map(w8).filter(w=>w<=focusWeek())],null,w=>{const nt=wkHw(me,w).filter(lesson),rc=weekRecaps(me,w);
-    return `${nt.length?`<ul class="ls tp0">${nt.map(h=>noteRow(h,me)).join('')}</ul>`:''}${rc.map(c=>`<div class="rcp"><h2>Class on ${esc(eD(c.date))}</h2>${recapBody(c,true)}</div>`).join('')}${nt.length||rc.length?'':nil(w>focusWeek()?'After our next class':'No notes for this week')}`})}
+    return `${nt.length?`<ul class="ls tp0">${nt.map(h=>noteRow(h,me)).join('')}</ul>`:''}${rc.map(c=>`<div class="rcp"><h2>From your ${esc(pd(c.date).toLocaleDateString('en-US',{month:'short',day:'numeric'}))} class</h2>${recapBody(c,true)}</div>`).join('')}${nt.length||rc.length?'':nil(w>focusWeek()?'After our next class':'No notes for this week')}`})}
 function sHw(me){if(compact())return sHwWeek(me);const tk=S.sp.slice(3),all=mineOf(me).filter(h=>!tk||trackOf(h)===tk),f=SFE.find(x=>x[0]===S.sf)||SFE[0],list=all.filter(h=>f[2](st(h,me))),wk=[...new Set(list.map(h=>studentWeek(h,me)))].sort().reverse();
   return `<div class="hd"><h1>${SN[S.sp]}</h1></div>
   <div class="tb sub1" role="group" aria-label="Status">${SFE.map(([k,l,t])=>`<button data-act="sf" data-k="${k}" aria-pressed="${f[0]===k}">${l}<small>${all.filter(h=>t(st(h,me))).length}</small></button>`).join('')}</div>
@@ -1389,18 +1407,24 @@ function sHw(me){if(compact())return sHwWeek(me);const tk=S.sp.slice(3),all=mine
 
 /* 노트: 수업 정리본 + 수업 때 한 퀴즈와 롤플레이 */
 const recaps=me=>Object.entries(S.fb).filter(([k,v])=>k.startsWith('lesson~'+me+'~')&&v&&v.done).map(([,v])=>v).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-function recapBody(c,mini){const q=c.quiz||[],r=c.role,rp=r?`<ul class="rp">${(r.lines||[]).map(x=>`<li><small>${x.w==='s'?'You':'Dojun'}</small><span class="ko">${x.f&&x.f!==x.t?`<s>${esc(x.t)}</s> <b>${esc(x.f)}</b>`:esc(x.t)}</span>${x.g?sq('done'):''}</li>`).join('')}</ul>${r.fb?`<p class="say">${esc(r.fb)}</p>`:''}`:'';
+/* 뜻을 가리고 스스로 떠올려 보기 */
+const HE={},RV={};
+function recapBody(c,mini){const q=c.quiz||[],r=c.role,rp=r?`<ul class="rp">${(r.lines||[]).map(x=>`<li><small>${x.w==='s'?'You':'Dojun'}</small><span class="ko">${x.f&&x.f!==x.t?fixPair(x.t,x.f):esc(x.t)}</span>${x.g?sq('done'):''}</li>`).join('')}</ul>${r.fb?`<p class="say">${esc(r.fb)}</p>`:''}`:'';
   return `${c.fb?`<p class="say">${esc(c.fb)}</p>`:''}
-  ${q.length?`<ul class="ls qe2${mini?' wd2':''}">${q.map(x=>`<li>${sq(x.r==='ok'?'done':'ng')}<b class="ko">${esc(x.a)}</b><span class="ow">${esc(x.q)}</span>${x.c?`<span class="cmt">${esc(x.c)}</span>`:''}</li>`).join('')}</ul>`:''}
+  ${q.length?[['Practice again',x=>x.r!=='ok'],['You know these',x=>x.r==='ok']].filter(([,f])=>q.some(f)).map(([t,f],gi)=>{const g=q.filter(f);return g.length?`<h3 class="wh3">${t}${gi?'':`<button class="hbt" data-act="hen" data-k="${esc(c.date)}" aria-pressed="${!!HE[c.date]}">${HE[c.date]?'Show English':'Hide English'}</button>`}</h3><ul class="ls qe2${mini?' wd2':''}">${g.map(x=>`<li><b class="ko">${esc(x.a)}</b>${HE[c.date]&&!RV[c.date+x.a]?`<button class="hbt" data-act="rev" data-k="${esc(c.date+x.a)}" aria-label="Show the meaning of ${esc(x.a)}">Show</button>`:`<span class="ow">${esc(x.q)}</span>${x.c?`<span class="cmt">${esc(x.c)}</span>`:''}`}</li>`).join('')}</ul>`:''}).join(''):''}
   ${!r?'':mini?`<details class="rpd" data-k="rp${esc(c.date)}"${S.det['rp'+c.date]?' open':''}><summary>Role play${r.scene?`: ${esc(r.scene)}`:''}</summary>${rp}</details>`:`<p class="lh2">Role play${r.scene?` <span>${esc(r.scene)}</span>`:''}</p>${rp}`}`}
 function sNotes(me){if(compact())return sNoteWeek(me);const l=mineOf(me).filter(lesson).sort((a,b)=>(b.created||0)-(a.created||0)),rc=recaps(me);
   return `<div class="hd"><h1>Review Notes</h1></div>${l.length?`<ul class="ls tp0 sec">${l.map(h=>noteRow(h,me)).join('')}</ul>`:rc.length?'':nil('No notes yet')}
   ${rc.map(c=>`<section class="sec"><h2>${esc(eD(c.date))}${(c.quiz||[]).length?` <span>Quiz ${c.quiz.filter(x=>x.r==='ok').length}/${c.quiz.length}</span>`:''}</h2>${recapBody(c)}</section>`).join('')}`}
 
 function sFb(me){const l=fbs(me);return `<div class="hd"><h1>Feedback</h1></div>${l.map(h=>{const f=S.fb[K(h,me)]||{};
-  return `<section class="sec"><h2>${esc(cardTitle(h))} <span>${eD(ymd(new Date(fbAt(h,me))))}</span><button class="btn sm" data-act="open" data-h="${esc(h.id)}" data-s="${esc(me)}">Open</button></h2>${ws(h)?'':fbLines(h,me)}${f.overall?`<p class="say">${esc(f.overall)}</p>`:''}</section>`}).join('')||nil('No feedback yet')}`}
+  return `<section class="sec"><h2>${esc(cardTitle(h))} <span>${eD(ymd(new Date(fbAt(h,me))))}</span><button class="btn sm" data-act="open" data-h="${esc(h.id)}" data-s="${esc(me)}">View homework</button></h2>${ws(h)?'':fbLines(h,me)}${f.overall?`<p class="say">${esc(f.overall)}</p>`:''}</section>`}).join('')||nil('No feedback yet')}`}
+/* 바뀐 낱말만 표시. 문장부호만 다르면 제안으로 */
+function fixPair(tx,fx,sug){const a=tx.split(/\s+/),b=fx.split(/\s+/);let i=0,j=0;const e=(x,y)=>norm(x)===norm(y);while(i<a.length&&i<b.length&&e(a[i],b[i]))i++;while(j<a.length-i&&j<b.length-i&&e(a[a.length-1-j],b[b.length-1-j]))j++;
+  const w=(l,t)=>{const m=l.slice(i,l.length-j).join(' ');return [esc(l.slice(0,i).join(' ')),m?`<${t}>${esc(m)}</${t}>`:'',esc(l.slice(l.length-j).join(' '))].filter(Boolean).join(' ')};
+  return sug||norm(tx)===norm(fx)?`<span class="fx0"><small>You</small>${esc(tx)}</span><span class="fx1"><small>Or</small>${w(b,'b')}</span>`:`<span class="fx0"><small>You</small>${w(a,'s')}</span><span class="fx1"><small>Fix</small>${w(b,'b')}</span>`}
 function fbLines(h,s){const fi=fbItems(h,s);return `<ul class="ls fbl">${items(h,s).map((it,i)=>{const tx=String(it.text||'').trim(),fx=String(fi[i].fix||'').trim(),ch=fx&&fx!==tx,u=h.kind==='photo'?src(it):'';
-  return `<li>${u?`<img class="pimg" src="${esc(u)}" alt="Photo ${i+1}">`:''}<div><p class="ko">${ch?`<s>${esc(tx)}</s>${esc(fx)}`:esc(tx)}</p>${fi[i].note?`<p class="ow">${esc(fi[i].note)}</p>`:''}</div>${ch?'':sq('done')}</li>`}).join('')}</ul>`}
+  return `<li>${u?`<img class="pimg" src="${esc(u)}" alt="Photo ${i+1}">`:''}<div><p class="ko">${ch?fixPair(tx,fx,fi[i].sug):esc(tx)}</p>${ch&&fi[i].sug?'<p class="okl">Your sentence is correct.</p>':''}${fi[i].note?`<p class="ow">${esc(fi[i].note)}</p>`:''}</div>${ch&&!fi[i].sug?'':sq('done')}</li>`}).join('')}</ul>`}
 
 function sView(){const me=who();
   const p=!me?nil('학생 없음'):S.sp.startsWith('hw')?sHw(me):({notes:sNotes,fb:sFb}[S.sp]||sHome)(me);
@@ -1459,21 +1483,41 @@ function memoFor(l){const v=mtext().trim();if(!v)return '';const nm=sname(l.sid)
 
 /* detail */
 const back=()=>`<button class="btn ghost" data-act="back">${TI.prev}${T()?esc(pgName(S.pg)):SN[S.sp]}</button>`;
+/* 선생님이 안내를 비워 두면 기본 안내를 보여 줌 */
+const ask=h=>String(h.prompt||'').trim()?h:{...h,prompt:h.kind==='vocab'?'Write the Korean word.':h.kind==='grammar'?'Fill in the blank.':h.kind==='photo'?`Add ${h.count||3} photos. Write one Korean sentence for each.\n\nExample: 라면 먹었어요. (I ate ramen.)`:`Write ${h.count||3} sentences in Korean.`};
 /* 아래는 학생이 푸는 화면 */
-function head(h,s,r){return `<div class="th"><h1>${esc(cardTitle(h))}</h1>${r||''}</div><p class="meta"><span>${EK[kOf(h)]}</span><span>${mins(h)} min</span>${dueOf(h,s)?`<span>Due ${esc(fmtDue(dueOf(h,s)))}</span>`:''}${relTag(h,s)}</p>`}
+function head(h,s,r){return `<div class="th"><h1>${esc(cardTitle(h))}</h1>${r||''}</div><p class="meta"><span>${EK[kOf(h)]}</span><span>${!didIt(h,s)&&prog(h,s)>0?leftMin(h,s)+' min left':mins(h)+' min'}</span>${dueOf(h,s)?`<span>Due ${esc(fmtDue(dueOf(h,s)))}</span>`:''}${relTag(h,s)}</p>`}
 
+/* 힌트: 첫 글자와 글자 수. 한 글자면 첫 자음 */
+const CHO=[...'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'];
+function hintOf(a){const c=[...String(a).split('/')[0].trim()],k=c[0]?c[0].charCodeAt(0)-0xAC00:-1;
+  return c.length>1?c[0]+c.slice(1).map(x=>/\s/.test(x)?'  ':/[.,!?]/.test(x)?x:' _').join(''):k>=0&&k<11172?`starts with ${CHO[Math.floor(k/588)]}`:'one letter'}
+const HT={};
+/* "(보다)" 같은 문제: 규칙대로 만든 답이 정답과 똑같을 때만 "보 + 았어요"를 돌려줌. 불규칙이면 비움 */
+function ruleOf(q){const m=/\(([가-힣]+)다\)/.exec(String(q.q)),a=String(q.a).split('/')[0].trim().replace(/[.!?]+$/,'');if(!m)return '';
+  const st_=m[1],l=st_.charCodeAt(st_.length-1)-0xAC00,ch=Math.floor(l/588),ju=Math.floor(l%588/28),jo=l%28,pre=st_.slice(0,-1),br=ju===0||ju===8||ju===2,mk=(j,t)=>String.fromCharCode(0xAC00+ch*588+j*28+t),MG={0:0,8:9,13:14,20:6,1:1,5:5,4:4,6:6,11:10};
+  for(const past of [true,false]){const sf=past?(br?'았어요':'었어요'):br?'아요':'어요';let f='';
+    if(st_.endsWith('하')){f=pre+(past?'했어요':'해요');if(f===a)return `${st_} + ${past?'였어요':'여요'}`;continue}
+    if(jo)f=st_+sf;else if(MG[ju]!=null)f=pre+mk(MG[ju],past?20:0)+(past?'어요':'요');
+    if(f===a)return `${st_} + ${sf}`}
+  return ''}
+const JU=[...'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'];
+/* 보 + 았어요 → "ㅗ + ㅏ = ㅘ" */
+function vowOf(q){const r=ruleOf(q),st_=r.split(' + ')[0];if(!r||st_.endsWith('하'))return '';const l=st_.charCodeAt(st_.length-1)-0xAC00;if(l%28)return '';const ju=Math.floor(l%588/28),to={8:'ㅏ,ㅘ',13:'ㅓ,ㅝ',20:'ㅓ,ㅕ',0:'ㅏ,ㅏ',11:'ㅓ,ㅙ'}[ju];return to?`${JU[ju]} + ${to.replace(',',' = ')}`:''}
+function whyOf(q,t){const a=norm(String(q.a).split('/')[0]),x=norm(t);
+  return /요요$/.test(x)&&!/요요$/.test(a)?'Use only one 요. ':x+'요'===a?'Add 요 at the end. ':/다$/.test(x)&&!/다$/.test(a)?'Change the ending of the verb. ':''}
 function nextBtn(h,s){const n=nextHw(s,h.id);
-  return n?`<button class="btn pri" data-act="open" data-h="${esc(n.id)}" data-s="${esc(s)}">Next: ${esc(cardTitle(n))}${TI.next}</button>`:`<button class="btn" data-act="back">All done</button>`}
+  return n?`<button class="btn pri" data-act="open" data-h="${esc(n.id)}" data-s="${esc(s)}">Next: ${esc(cardTitle(n))}, ${leftMin(n,s)} min${TI.next}</button>`:`<button class="btn" data-act="back">All done</button>`}
 function sheet(h,s,ed){
 const its=items(h,s),x=S.subs[K(h,s)]||{},f=S.fb[K(h,s)]||{},sc=score(h,s),c=Array.isArray(x.checked)?x.checked:[],tries=x.tries||0,all=sc&&sc.k===sc.n,note=lesson(h);
 const rows=(h.qs||[]).map((q,i)=>{const t=its[i].text,chk=norm(t)&&c[i]!=null&&norm(c[i])===norm(t),ok=chk&&isOk(h,s,i,t),ng=chk&&!ok,parts=String(q.q).split(/_{2,}/);
 const inp=`<input class="blank" enterkeyhint="${i===(h.qs||[]).length-1?'done':'next'}" data-text="${i}" data-h="${esc(h.id)}" data-s="${esc(s)}" value="${esc(t)}"${!ed||ok||all?' readonly':''} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${i+1}"${parts.length>1?` style="width:${Math.min(14,Math.max(4,[...String(q.a).split('/')[0]].length*1.4+2))}em"`:''}>`;
-const body=parts.length>1?`<div class="qt ko">${esc(parts[0])}${inp}${esc(parts.slice(1).join('___'))}</div>`:`<div class="qt vq"><span class="w">${esc(q.q)}</span>${inp}</div>`;
-return `<li class="q${ok?' ok':ng?' ng':''}"><span class="no">${i+1}</span><div>${body}${ed&&ng&&tries>=3?`<p class="ans">→ ${esc(String(q.a).split('/')[0])}</p>`:''}</div>${ok||ng?`<span role="img" aria-label="${ng?'Incorrect':'Correct'}">${sq(ng?'ng':'done')}</span>`:'<span></span>'}</li>`}).join('');
-const main=`${head(h,s,sc?`<span class="sco">${sc.k}<small>/${sc.n}</small></span>`:'')}${sc||note?'':live(h,s)}${h.prompt?noteBody(h):''}
+const body=parts.length>1?`<div class="qt ko">${esc(parts[0])}${ok||all?`<b class="okv">${esc(t)}</b>`:inp}${esc(parts.slice(1).join('___'))}</div>`:`<div class="qt vq"><span class="w">${esc(q.q)}</span>${inp}</div>`;
+return `<li class="q${ok?' ok':ng?' ng':''}"><span class="no">${i+1}</span><div>${body}${ed&&ng?tries>=3?`<p class="ans">Answer: <b class="ko">${esc(String(q.a).split('/')[0])}</b></p>`:HT[h.id+i]?`<p class="hnt">${esc(whyOf(q,c[i])||'Hint: ')}<b class="ko">${esc(ruleOf(q)||hintOf(q.a))}</b>${vowOf(q)?` <span class="ko">(${vowOf(q)})</span>`:''}</p>`:`<button class="hbt" data-act="hint" data-k="${esc(h.id+i)}">Show hint</button>`:''}${ed&&ok&&(x.miss||[]).includes(i)&&ruleOf(q)?`<p class="hnt"><b class="ko">${esc(ruleOf(q)+' → '+String(q.a).split('/')[0])}</b></p>`:''}</div>${ok||ng?`<span role="img" aria-label="${ng?'Incorrect':'Correct'}">${sq(ng?'ng':'done')}</span>`:'<span></span>'}</li>`}).join('');
+const main=`${head(h,s,sc?`<span class="sco">${sc.k}<small>/${sc.n}</small></span>`:'')}${sc||note?'':live(h,s)}${noteBody(ask(h))}
 <ol class="qs">${rows}</ol>
 ${f.done&&f.overall?`<p class="say">${esc(f.overall)}</p>`:''}
-${ed?`<div class="actions">${all?`<p class="okmsg">All correct</p>${nextBtn(h,s)}`:`<button class="btn pri" data-act="check" data-h="${esc(h.id)}" data-s="${esc(s)}"${ready(h,its)?'':' disabled'}>${btnLbl(h,s)}</button>${sc?`<span class="mute">Try ${tries}. Fix the red ones.</span>`:''}`}</div>`:''}`;
+${ed?`<div class="actions">${all?`<p class="okmsg">All correct</p>${nextBtn(h,s)}`:`<button class="btn pri" data-act="check" data-h="${esc(h.id)}" data-s="${esc(s)}"${ready(h,its)?'':' disabled'}>${btnLbl(h,s)}</button>${sc?`<span class="mute">${tries<3?`Fix the red one${sc.n-sc.k>1?'s':''}. Answers show after 3 tries.`:'Type the answer shown to finish.'}</span>`:''}`}</div>`:''}`;
 return note?`<div class="d2 ntd"><div>${main}</div>${noteToc(h)}</div>`:`<div class="one">${main}</div>`}
 
 function writeView(h,s,ed){
@@ -1481,9 +1525,9 @@ const its=items(h,s),x=S.subs[K(h,s)]||{},ph=h.kind==='photo',done=st(h,s)==='do
 let body;
 if(done)body=fbLines(h,s)+((S.fb[K(h,s)]||{}).overall?`<p class="say">${esc(S.fb[K(h,s)].overall)}</p>`:'')+(ed?`<div class="actions">${nextBtn(h,s)}</div>`:'');
 else body=`<div class="slots ${ph?'wph':'wtx'}">${its.map((it,i)=>`<div class="slot">${ph?photo(h,s,i,it,ed):''}
-<label class="no" for="t-${id}-${i}">${i+1}</label><input class="ko" id="t-${id}-${i}" enterkeyhint="${i===its.length-1?'done':'next'}" data-text="${i}" data-h="${id}" data-s="${sid}" value="${esc(it.text)}"${ed?'':' readonly'} placeholder="${ph?'라면 먹었어요.':'한국어로'}" autocomplete="off"></div>`).join('')}</div>
+<label class="no${!x.submitted&&one(h,it)?' ok':''}" for="t-${id}-${i}">${ph?`${i+1} of ${its.length}`:i+1}</label><input class="ko" id="t-${id}-${i}" enterkeyhint="${i===its.length-1?'done':'next'}" data-text="${i}" data-h="${id}" data-s="${sid}" value="${esc(it.text)}"${ed?'':' readonly'} placeholder="${ph?'One Korean sentence':'Write in Korean'}" autocomplete="off"></div>`).join('')}</div>
 ${ed?`<div class="actions">${x.submitted?`<p class="okmsg">Sent. Dojun will check it soon.</p>${nextBtn(h,s)}`:`<button class="btn pri" data-act="submit" data-h="${id}" data-s="${sid}"${ready(h,its)?'':' disabled'}>${btnLbl(h,s)}</button>`}</div>`:''}`;
-return `<div class="one${ph?' w':''}">${head(h,s)}${done||x.submitted?'':live(h,s)}${h.prompt?noteBody(h):''}${body}</div>`}
+return `<div class="one${ph?' w':''}">${head(h,s)}${done||x.submitted?'':live(h,s)+(ed?`<p class="svd" aria-live="polite">${filled(h,s)?'Draft saved':'Saves as you go'}</p>`:'')}${done?'':noteBody(ask(h))}${body}</div>`}
 
 function editBox(h){const w=ws(h);
 return `<details data-k="edit"${S.det.edit||S.arm===h.id?' open':''}><summary>수정 · 삭제</summary><div class="narrow">
@@ -1524,7 +1568,8 @@ app.addEventListener('focusout',()=>setTimeout(()=>{if(S.dirty&&!hold&&!editing(
 
 function refreshLive(h,s){
 const b=[...app.querySelectorAll('button[data-act=submit],button[data-act=check]')].find(x=>x.dataset.h===h.id&&x.dataset.s===s);if(b){b.disabled=!ready(h,items(h,s));b.textContent=btnLbl(h,s)}
-const l=[...app.querySelectorAll('.pr.live')].find(x=>x.dataset.k===K(h,s));if(l)l.outerHTML=live(h,s);header()}
+const l=[...app.querySelectorAll('.pr.live')].find(x=>x.dataset.k===K(h,s));if(l)l.outerHTML=live(h,s);
+if(!ws(h))items(h,s).forEach((it,i)=>{const e=app.querySelector(`label.no[for="t-${CSS.escape(h.id)}-${i}"]`);if(e)e.classList.toggle('ok',one(h,it))});header()}
 function setSub(h,s,its,delay){const k=K(h,s);setLocal('subs',k,{...(S.subs[k]||{}),items:its,updated:Date.now()},delay)}
 
 async function shrink(file){
@@ -1606,7 +1651,7 @@ function freshSet(due){const sun=ymd(addD(monday(new Date()),6));return {mode:'s
 function act(a,b){
 if(app.inert)return;
 const d=b.dataset,o=S.open&&S.open.h?S.open:null,h=S.hw.find(x=>x.id===(d.h||(o&&o.h))),s=d.s||(o&&o.s);
-if(a==='jump'){const target=document.getElementById(d.target);if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}return}
+if(a==='jump'){if(b.tagName==='A'&&window.event)window.event.preventDefault();const target=document.getElementById(d.target);if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'})}return}
 if(a==='track'&&T()&&S.form){S.form.track=d.v;render();return}
 if(a==='view'){S.view=d.v;if(d.v==='student'&&S.owner&&!stu(S.as))S.as=(studs()[0]||{}).id||null;
 if(S.open==='new')S.open=null;S.focused=false;render()}
@@ -1667,6 +1712,7 @@ const sc=score(h,s);return sc.k===sc.n?'100! Perfect!':`${sc.k} / ${sc.n} · Fix
 else if(a==='accept'){const k=K(h,s),fi=fbItems(h,s),i=+d.i,c=(S.subs[k]||{}).checked||[];
 fi[i]={...fi[i],ok:fi[i].ok?'':norm(c[i])};setLocal('feedback',k,{...(S.fb[k]||{}),items:fi},0);render()}
 else if(a==='send'){const k=K(h,s);finalize('feedback',k,{...(S.fb[k]||{}),items:fbItems(h,s),done:Date.now()},()=> '보냈어요')}
+else if(a==='sug'){const k=K(h,s),fi=fbItems(h,s),i=+d.i;fi[i]={...fi[i],sug:!fi[i].sug};setLocal('feedback',k,{...(S.fb[k]||{}),items:fi},0);render()}
 else if(a==='perfect'){const k=K(h,s),fi=fbItems(h,s),i=+d.i;fi[i]={...fi[i],fix:'',note:'Perfect!'};setLocal('feedback',k,{...(S.fb[k]||{}),items:fi},0);render()}
 else if(a==='ladder'){const k=K(h,s),lines=items(h,s).filter(it=>String(it.text||'').trim()).map(it=>`· ${it.text}
   예/아니요:
