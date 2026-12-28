@@ -127,15 +127,20 @@ const preference=form.querySelector('.preference')
 const openings=[
   'I’d love to try a free 20-minute Korean chat.',
   'I’d like to book one 50-minute Korean lesson ($30).',
-  'I’d like to book four Korean lessons ($110).'
+  'I’d like to book four Korean lessons ($110).',
+  'I’d love an in-person lesson in Seoul on a weekend.'
 ]
 function updateDraft(){
   const choice=form.elements.lesson.selectedIndex
-  const value=preference.open?form.elements.when.value:''
+  const inSeoul=choice===3
+  preference.hidden=inSeoul
+  const value=!inSeoul&&preference.open?form.elements.when.value:''
   const when=value?scheduleView.requestTime(value,choice===0?20:50):{}
   const greeting='Hi Dojun! '+openings[choice]
-  fallback.value=greeting+'\n\n'+(when.text?'Would this time work for you?\n'+when.text:'Could we find a time together?')
-  fallback.rows=when.text?6:4
+  const question=inSeoul?'When and where could we meet?':
+    when.text?'Would this time work for you?\n'+when.text:'Could we find a time together?'
+  fallback.value=greeting+'\n\n'+question
+  fallback.rows=when.text||inSeoul?6:4
   emailButton.disabled=!!when.error
   tiktok.setAttribute('aria-disabled',String(!!when.error))
   response.textContent=when.error||'On TikTok, tap Message and paste the text above.'
