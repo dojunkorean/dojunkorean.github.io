@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@1,300;1,400&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>
-<script src="sets.js?v=1"></script>
+<script src="sets.js?v=2"></script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#131312);--ink:light-dark(#1c1b19,#efeee8);--mute:light-dark(#6d6b64,#a19f97);--line:light-dark(#e7e4da,#2f2e2a);--card:light-dark(#f7f5ee,#1d1c1a);--paper:light-dark(#fffdf6,#1a1916);--sun:#ffd23f;--dark:#1c1b19;--red:light-dark(#e03131,#ff7a7a);--red-bg:light-dark(#fdeaea,#3a1717);--ok:light-dark(#1f7a44,#86dba6);--ok-bg:light-dark(#e6f5eb,#16301f);--warn:light-dark(#7a5a00,#f2cd60);--warn-bg:light-dark(#fff3cc,#3a300c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -838,7 +838,7 @@ const dOff=d=>((+d)+6)%7;
 const dayIn=(w,d)=>ymd(addD(pd(w),dOff(d)));
 const dayOpts=sel=>WEEK.map(j=>`<option value="${j}"${+sel===j?' selected':''}>${DAYS[j]}요일</option>`).join('');
 function dayOfStu(id){const x=stu(id);if(x&&x.dueDay!=null)return +x.dueDay;const h=S.hw.find(h=>h.dues&&h.dues[id]);return h?pd(h.dues[id]).getDay():6}
-function duesFor(to,due){if(!due)return {};const w=ymd(monday(pd(due)));return Object.fromEntries(to.filter(x=>stu(x)&&stu(x).dueDay!=null).map(x=>[x,dayIn(w,stu(x).dueDay)]))}
+function duesFor(to,due){if(!due)return {};const w=ymd(monday(pd(due)));return Object.fromEntries(to.filter(x=>stu(x)&&stu(x).dueDay!=null).map(x=>{const d=dayIn(w,stu(x).dueDay),t=ymd(new Date());return [x,d<t&&due>=t?due:d]}))}/* 그 요일이 이미 지났으면 고른 날짜 그대로 */
 const clsName=()=>String(S.cfg.className||'').trim()||'Korean College';
 const josa=(w,a,b)=>{const c=[...String(w).trim()].pop()||'',k=c.charCodeAt(0);if(k>=0xAC00&&k<=0xD7A3)return (k-0xAC00)%28?a:b;return /[aeiouy]$/i.test(c)?b:a};
 const joinUrl=()=>location.origin+location.pathname+'#join';
@@ -1101,7 +1101,7 @@ const fRow=(l,x,sub)=>`<div class="fr"><b>${l}${sub?`<span>${sub}</span>`:''}</b
 const pick=(act,key,l,v)=>`<div class="chips">${l.map(([k,t])=>`<button class="chip" data-act="${act}" data-${key}="${k}" aria-pressed="${k===v}">${t}</button>`).join('')}</div>`;
 const cTrack=F=>fRow('영역',pick('track','v',['weekly','review'].map(k=>[k,trackName(k)]),F.track||'weekly')+(F.track==='review'?'<span class="mute" style="font-size:12px">제목에 ‘수업 노트’를 넣으면 노트로 표시</span>':''));
 const cTo=F=>fRow('학생',`<div class="chips">${studs().map(s=>`<button class="chip" data-act="to" data-s="${esc(s.id)}" aria-pressed="${F.to.includes(s.id)}">${esc(sname(s.id))}${s.dueDay!=null?` <small>${DAYS[s.dueDay]}</small>`:''}</button>`).join('')||'<span class="mute">학생 없음</span>'}</div>`);
-const cDue=(F,id)=>fRow('기한',`<input type="date" id="${id}" data-form="due" value="${esc(F.due)}" aria-label="기한"${studs().some(s=>s.dueDay!=null)?' title="요일이 정해진 학생은 그 주의 그 요일"':''}>`);
+const cDue=(F,id)=>fRow('기한',`<input type="date" id="${id}" data-form="due" value="${esc(F.due)}" aria-label="기한"${studs().some(s=>s.dueDay!=null)?' title="요일이 정해진 학생은 그 주의 그 요일. 이미 지났으면 고른 날짜"':''}>`);
 const tIn=(F,k,id)=>`<input id="${id}" data-form="${k}" value="${esc(F[k])}" aria-label="제목" placeholder="제목">`;
 const lineBox=(F,k,id,ph)=>`<textarea class="ko" id="${id}" data-form="${k}" rows="6" aria-label="문제 = 정답" placeholder="${ph}">${esc(F[k])}</textarea>`;
 const nQ=(F,k)=>`<i id="n-${k}" style="font-style:normal">${parse(F[k]).length}문제</i>`;
